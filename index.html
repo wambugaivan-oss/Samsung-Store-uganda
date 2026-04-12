@@ -1,0 +1,2834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samsung Store Uganda – Phones, Repairs, Laptops & Accessories | Kampala</title>
+<meta name="description" content="Samsung Store Uganda. Buy Samsung phones, laptops, TVs & accessories in Kampala. Expert Samsung repairs, screen replacement, software fixes. Call 0756922058. William Street. We Sell, We Buy, We Fix.">
+<meta name="keywords" content="Samsung Store Uganda, Samsung repair Kampala, Samsung screen replacement Uganda, Galaxy S25 Uganda, Samsung software fix Uganda, Samsung laptop Uganda, sell phone Uganda, buy used phone Kampala">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;700&family=Unbounded:wght@200;400;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f0ede8;
+  --bg2: #e8e4de;
+  --dark: #0a0a0a;
+  --blue: #1428A0;
+  --blue-light: #1b33c0;
+  --muted: #888880;
+  --white: #fafaf8;
+  --green: #25D366;
+  --red: #e53935;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background: var(--bg);
+  color: var(--dark);
+  overflow-x: hidden;
+  cursor: crosshair;
+}
+
+/* ── CURSOR ── */
+.cursor {
+  width: 12px; height: 12px;
+  background: var(--blue);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%,-50%);
+  transition: transform 0.1s, width 0.2s, height 0.2s;
+  mix-blend-mode: multiply;
+}
+
+/* ── SLOGAN BANNER ── */
+.slogan-bar {
+  background: var(--blue);
+  padding: 10px 0;
+  overflow: hidden;
+  position: relative;
+  z-index: 101;
+}
+.slogan-bar-inner {
+  display: flex;
+  animation: ticker 18s linear infinite;
+  white-space: nowrap;
+}
+.slogan-bar-inner span {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.9);
+  padding: 0 32px;
+}
+.slogan-bar-inner span.dot { color: rgba(255,255,255,0.3); padding: 0 8px; }
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 36px; left:0; right:0; z-index:100;
+  display:flex; justify-content:space-between; align-items:center;
+  padding: 20px 6%;
+  background: rgba(240,237,232,0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+  transition: top 0.3s;
+}
+nav.scrolled { top: 0; }
+.nav-mark {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--dark);
+}
+.nav-mark span { color: var(--blue); }
+.nav-right {
+  display:flex; gap:28px; align-items:center;
+}
+.nav-right a {
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--muted);
+  transition: color 0.2s;
+}
+.nav-right a:hover { color: var(--dark); }
+.nav-wa {
+  background: var(--dark) !important;
+  color: var(--white) !important;
+  padding: 10px 20px;
+  font-size: 0.7rem !important;
+  letter-spacing: 2px;
+}
+/* Hamburger */
+.nav-ham {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 4px;
+}
+.nav-ham span {
+  display: block;
+  width: 24px; height: 2px;
+  background: var(--dark);
+  transition: all 0.3s;
+}
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: var(--bg);
+  z-index: 200;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(22px, 6vw, 42px);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  text-decoration: none;
+  color: var(--dark);
+  transition: color 0.2s;
+}
+.mobile-menu a:hover { color: var(--blue); }
+.mobile-close {
+  position: absolute;
+  top: 24px; right: 6%;
+  font-size: 2rem;
+  cursor: pointer;
+  color: var(--dark);
+  background: none;
+  border: none;
+  font-family: 'Unbounded', sans-serif;
+}
+
+/* ── HERO ── */
+.hero {
+  min-height: 100vh;
+  display:flex; flex-direction:column; justify-content:flex-end;
+  padding: 0 6% 0;
+  padding-top: 140px;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.hero-num {
+  position: absolute;
+  top: 50%; right: 5%;
+  transform: translateY(-50%);
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(200px, 35vw, 480px);
+  font-weight: 900;
+  color: rgba(20,40,160,0.055);
+  letter-spacing: -10px;
+  pointer-events: none;
+  line-height: 1;
+}
+
+.hero-eyebrow {
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 20px;
+  opacity: 0;
+  animation: riseIn 0.8s 0.2s ease forwards;
+}
+
+.hero h1 {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(48px, 9.5vw, 130px);
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -3px;
+  text-transform: uppercase;
+  opacity: 0;
+  animation: riseIn 0.9s 0.35s ease forwards;
+}
+.hero h1 em {
+  font-style: normal;
+  color: var(--blue);
+  display: block;
+}
+
+.hero-slogan {
+  margin-top: 28px;
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(13px, 2vw, 20px);
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--dark);
+  opacity: 0;
+  animation: riseIn 0.9s 0.45s ease forwards;
+}
+.hero-slogan .dot-sep { color: var(--blue); margin: 0 10px; }
+
+.hero-sub {
+  margin-top: 20px;
+  max-width: 420px;
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.8;
+  font-weight: 300;
+  opacity: 0;
+  animation: riseIn 0.9s 0.55s ease forwards;
+}
+
+.hero-actions {
+  margin-top: 40px;
+  display:flex; gap:16px; align-items:center; flex-wrap:wrap;
+  opacity: 0;
+  animation: riseIn 0.9s 0.65s ease forwards;
+  padding-bottom: 60px;
+}
+.btn-dark {
+  background: var(--dark);
+  color: var(--white);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 16px 32px;
+  text-decoration: none;
+  transition: background 0.2s;
+  display:inline-flex; align-items:center; gap:10px;
+}
+.btn-dark:hover { background: var(--blue); }
+.btn-ghost {
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 2px;
+  transition: color 0.2s;
+}
+.btn-ghost:hover { color: var(--dark); }
+
+.hero-ticker {
+  position: relative;
+  background: var(--blue);
+  padding: 10px 0;
+  overflow: hidden;
+  margin: 0 -6%;
+  width: calc(100% + 12%);
+}
+.ticker-inner {
+  display:flex;
+  animation: ticker 22s linear infinite;
+  white-space:nowrap;
+}
+.ticker-inner span {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.7);
+  padding: 0 28px;
+}
+.ticker-inner span.dot { color: rgba(255,255,255,0.3); padding: 0 8px; }
+@keyframes ticker { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+
+/* ── CATEGORIES ── */
+.categories {
+  padding: 80px 6%;
+  background: var(--dark);
+}
+.cat-title {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.3);
+  margin-bottom: 40px;
+}
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+}
+.cat-card {
+  background: #111;
+  padding: 36px 28px;
+  text-decoration: none;
+  color: var(--white);
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid #1a1a1a;
+}
+.cat-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--blue);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.cat-card:hover::before { opacity: 1; }
+.cat-card:hover { transform: translateY(-4px); }
+.cat-icon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 1;
+}
+.cat-name {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  position: relative;
+  z-index: 1;
+  margin-bottom: 8px;
+}
+.cat-desc {
+  font-size: 0.72rem;
+  color: rgba(255,255,255,0.45);
+  position: relative;
+  z-index: 1;
+  line-height: 1.6;
+}
+.cat-card:hover .cat-desc { color: rgba(255,255,255,0.75); }
+
+/* ── STATEMENT ── */
+.statement {
+  padding: 120px 6%;
+  background: var(--dark);
+  border-top: 1px solid #1a1a1a;
+}
+.statement p {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(28px, 4.5vw, 62px);
+  font-weight: 200;
+  line-height: 1.2;
+  color: var(--white);
+  max-width: 900px;
+}
+.statement p strong {
+  font-weight: 700;
+  color: var(--blue);
+}
+
+/* ── PRODUCTS ── */
+.products {
+  padding: 100px 6%;
+  background: var(--bg);
+}
+.prod-header {
+  display:flex; justify-content:space-between; align-items:flex-end;
+  margin-bottom: 64px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 24px;
+}
+.prod-title {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(28px, 5vw, 56px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  text-transform: uppercase;
+  line-height: 1;
+}
+.prod-count {
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.prod-filter {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+.filter-btn {
+  font-size: 0.68rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 8px 18px;
+  border: 1px solid #ccc;
+  background: transparent;
+  cursor: pointer;
+  font-family: 'Space Grotesk', sans-serif;
+  transition: all 0.2s;
+  color: var(--muted);
+}
+.filter-btn:hover, .filter-btn.active {
+  background: var(--dark);
+  color: var(--white);
+  border-color: var(--dark);
+}
+.prod-search {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px 18px;
+  border: 1px solid #ccc;
+  background: transparent;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.82rem;
+  color: var(--dark);
+  outline: none;
+  margin-bottom: 32px;
+  transition: border-color 0.2s;
+}
+.prod-search:focus { border-color: var(--blue); }
+.prod-search::placeholder { color: var(--muted); }
+
+.prod-list { display:flex; flex-direction:column; }
+
+.prod-item {
+  display:grid;
+  grid-template-columns: 80px 1fr auto;
+  align-items:center;
+  gap: 32px;
+  padding: 28px 0;
+  border-bottom: 1px solid #d4d0ca;
+  text-decoration: none;
+  color: var(--dark);
+  transition: all 0.3s;
+  cursor: pointer;
+}
+.prod-item:hover { padding-left: 16px; }
+.prod-item:hover .prod-item-name { color: var(--blue); }
+.prod-item:hover .prod-item-arrow { transform: translateX(6px); color: var(--blue); }
+.prod-item.hidden { display: none; }
+
+.prod-item-idx {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--muted);
+}
+.prod-item-body { display:flex; flex-direction:column; gap:6px; }
+.prod-item-tag {
+  font-size: 0.65rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--blue);
+  font-weight: 700;
+}
+.prod-item-name {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(18px, 3.5vw, 36px);
+  font-weight: 900;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  transition: color 0.3s;
+  line-height: 1.1;
+}
+.prod-item-desc {
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-weight: 300;
+  margin-top: 4px;
+}
+.prod-item-right { text-align:right; }
+.prod-item-price {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  display:block;
+  margin-bottom: 8px;
+}
+.prod-item-price-used {
+  font-size: 0.72rem;
+  color: var(--muted);
+  display: block;
+  margin-bottom: 8px;
+}
+.prod-item-arrow {
+  font-size: 1.4rem;
+  display:block;
+  transition: transform 0.3s, color 0.3s;
+}
+.badge {
+  display: inline-block;
+  font-size: 0.58rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 3px 8px;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+.badge-deal { background: var(--blue); color: white; }
+.badge-hot { background: var(--red); color: white; }
+.badge-new { background: var(--dark); color: white; }
+
+/* ── DARK PRODUCTS ── */
+.products-dark {
+  padding: 100px 6%;
+  background: var(--dark);
+}
+.products-dark .prod-header { border-color: #333; }
+.products-dark .prod-title { color: var(--white); }
+.products-dark .prod-count { color: #555; }
+.products-dark .prod-item { border-color: #222; color: var(--white); }
+.products-dark .prod-item:hover .prod-item-name { color: var(--blue); }
+.products-dark .prod-item-desc { color: #666; }
+.products-dark .prod-item-idx { color: #444; }
+.products-dark .prod-search { border-color: #333; color: var(--white); background: #111; }
+.products-dark .filter-btn { border-color: #333; color: #666; }
+.products-dark .filter-btn:hover, .products-dark .filter-btn.active { background: var(--white); color: var(--dark); border-color: var(--white); }
+
+/* ── FULL BANNER ── */
+.banner {
+  padding: 120px 6%;
+  background: var(--blue);
+  position: relative;
+  overflow: hidden;
+}
+.banner-bg {
+  position:absolute; top:50%; right:6%;
+  transform:translateY(-50%);
+  font-family:'Unbounded',sans-serif;
+  font-size: clamp(100px, 22vw, 280px);
+  font-weight:900;
+  color:rgba(255,255,255,0.06);
+  letter-spacing:-8px;
+  pointer-events:none;
+}
+.banner h2 {
+  font-family:'Unbounded',sans-serif;
+  font-size: clamp(32px, 6vw, 72px);
+  font-weight:900;
+  color:var(--white);
+  text-transform:uppercase;
+  letter-spacing:-2px;
+  line-height:1;
+  max-width:700px;
+  margin-bottom:32px;
+}
+.banner p {
+  color:rgba(255,255,255,0.65);
+  font-size:0.9rem;
+  max-width:480px;
+  line-height:1.8;
+  font-weight:300;
+  margin-bottom:40px;
+}
+.btn-white {
+  background:var(--white);
+  color:var(--dark);
+  font-family:'Space Grotesk',sans-serif;
+  font-size:0.78rem;
+  font-weight:700;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  padding:16px 36px;
+  text-decoration:none;
+  display:inline-flex; align-items:center; gap:10px;
+  transition:all 0.2s;
+}
+.btn-white:hover { background:var(--dark); color:var(--white); }
+
+/* ── REPAIRS ── */
+.repairs {
+  padding: 100px 6%;
+  background: var(--bg2);
+}
+.repairs-header {
+  display:flex; justify-content:space-between; align-items:flex-end;
+  margin-bottom: 60px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 24px;
+}
+.repairs-title {
+  font-family:'Unbounded',sans-serif;
+  font-size: clamp(28px, 5vw, 56px);
+  font-weight:900;
+  letter-spacing:-2px;
+  text-transform:uppercase;
+  line-height:1;
+}
+.repairs-sub {
+  font-size:0.7rem;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:var(--muted);
+}
+.repairs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+.repair-card {
+  background: var(--bg);
+  padding: 36px 28px;
+  text-decoration: none;
+  color: var(--dark);
+  transition: all 0.3s;
+  border: 1px solid #d4d0ca;
+  display: block;
+}
+.repair-card:hover {
+  background: var(--dark);
+  color: var(--white);
+  transform: translateY(-4px);
+}
+.repair-icon { font-size: 2rem; display: block; margin-bottom: 16px; }
+.repair-name {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+.repair-desc {
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+.repair-card:hover .repair-desc { color: rgba(255,255,255,0.5); }
+.repair-price {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--blue);
+  margin-bottom: 8px;
+}
+.repair-card:hover .repair-price { color: rgba(255,255,255,0.85); }
+.repair-time {
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ── SMART REPAIR BOOKING ── */
+.repair-booking {
+  padding: 100px 6%;
+  background: var(--dark);
+}
+.booking-title {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(28px, 5vw, 56px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  text-transform: uppercase;
+  color: var(--white);
+  margin-bottom: 12px;
+}
+.booking-sub {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 60px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.booking-progress {
+  display: flex;
+  gap: 0;
+  margin-bottom: 48px;
+  overflow-x: auto;
+}
+.bp-step {
+  flex: 1;
+  min-width: 80px;
+  text-align: center;
+  padding: 12px 8px;
+  font-size: 0.6rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #444;
+  border-bottom: 2px solid #222;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+.bp-step.active { color: var(--white); border-color: var(--blue); }
+.bp-step.done { color: var(--blue); border-color: var(--blue); }
+
+.booking-panel {
+  display: none;
+}
+.booking-panel.active { display: block; }
+.booking-panel h3 {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 24px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.booking-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+  margin-bottom: 32px;
+}
+.booking-option {
+  padding: 20px 16px;
+  border: 1px solid #222;
+  background: #111;
+  color: var(--white);
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+}
+.booking-option:hover, .booking-option.selected {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+.booking-option .opt-icon { font-size: 1.8rem; display: block; margin-bottom: 10px; }
+.booking-select {
+  width: 100%;
+  max-width: 500px;
+  padding: 14px 18px;
+  border: 1px solid #333;
+  background: #111;
+  color: var(--white);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.85rem;
+  outline: none;
+  margin-bottom: 24px;
+  cursor: pointer;
+}
+.booking-select:focus { border-color: var(--blue); }
+.booking-nav {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+.btn-blue {
+  background: var(--blue);
+  color: var(--white);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 14px 32px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-blue:hover { background: var(--blue-light); }
+.btn-outline {
+  background: transparent;
+  color: var(--white);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 14px 32px;
+  border: 1px solid #333;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-outline:hover { border-color: var(--white); }
+
+.booking-result {
+  background: #111;
+  border: 1px solid #222;
+  padding: 36px;
+  margin-bottom: 24px;
+}
+.booking-result h4 {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--blue);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+.booking-result p {
+  color: rgba(255,255,255,0.7);
+  font-size: 0.85rem;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+.booking-result .cost-range {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: var(--white);
+  margin: 16px 0;
+}
+
+/* ── REPAIR BANNER ── */
+.repair-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  background: var(--blue);
+  padding: 60px 6%;
+  flex-wrap: wrap;
+}
+.repair-banner h3 {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(22px, 4vw, 40px);
+  font-weight: 900;
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+.repair-banner p {
+  color: rgba(255,255,255,0.65);
+  font-size: 0.88rem;
+  max-width: 400px;
+  line-height: 1.7;
+}
+
+/* ── SELL YOUR DEVICE ── */
+.sell-section {
+  padding: 100px 6%;
+  background: var(--bg);
+}
+.sell-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+.sell-left h2 {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(28px, 5vw, 52px);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+  line-height: 1;
+  margin-bottom: 20px;
+}
+.sell-left p {
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
+.sell-form { display: flex; flex-direction: column; gap: 16px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.form-label {
+  font-size: 0.65rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--muted);
+}
+.form-input, .form-select, .form-textarea {
+  padding: 14px 16px;
+  border: 1px solid #ccc;
+  background: transparent;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.85rem;
+  color: var(--dark);
+  outline: none;
+  transition: border-color 0.2s;
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--blue); }
+.form-textarea { resize: vertical; min-height: 100px; }
+.form-input::placeholder, .form-textarea::placeholder { color: var(--muted); }
+
+/* Listings */
+.sell-listings { padding: 60px 6% 100px; background: var(--bg); }
+.listings-title {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 32px;
+}
+.listings-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+.listing-card {
+  background: var(--white);
+  border: 1px solid #d4d0ca;
+  padding: 28px;
+  position: relative;
+  transition: all 0.3s;
+}
+.listing-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+.listing-badge {
+  position: absolute; top: 16px; right: 16px;
+  background: var(--red);
+  color: white;
+  font-size: 0.58rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 4px 10px;
+}
+.listing-device {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+  margin-bottom: 8px;
+}
+.listing-cond {
+  font-size: 0.68rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--blue);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.listing-desc {
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+.listing-price {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 900;
+  margin-bottom: 4px;
+}
+.listing-time {
+  font-size: 0.68rem;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+.listing-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.btn-wa-sm {
+  background: var(--green);
+  color: white;
+  font-size: 0.68rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 10px 14px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: opacity 0.2s;
+}
+.btn-wa-sm:hover { opacity: 0.85; }
+.btn-call-sm {
+  background: var(--dark);
+  color: white;
+  font-size: 0.68rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 10px 14px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.2s;
+}
+.btn-call-sm:hover { background: var(--blue); }
+
+/* ── SWAP SECTION ── */
+.swap-section {
+  padding: 100px 6%;
+  background: var(--dark);
+}
+.swap-title {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(28px, 5vw, 56px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  text-transform: uppercase;
+  color: var(--white);
+  margin-bottom: 12px;
+}
+.swap-sub {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 60px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.swap-layout {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 24px;
+  align-items: start;
+}
+.swap-side h4 {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 24px;
+}
+.swap-mid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding-top: 60px;
+}
+.swap-arrow {
+  font-size: 2rem;
+  color: #333;
+}
+.swap-topup {
+  background: #111;
+  border: 1px solid #222;
+  padding: 24px;
+  text-align: center;
+  margin-top: 40px;
+}
+.swap-topup-label {
+  font-size: 0.65rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #666;
+  margin-bottom: 8px;
+}
+.swap-topup-amount {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--white);
+}
+
+/* ── SELL-OFF DEALS ── */
+.selloff-section {
+  padding: 100px 6%;
+  background: var(--bg2);
+}
+.selloff-title {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(28px, 5vw, 56px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.selloff-sub {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 60px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.selloff-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+}
+.selloff-card {
+  background: var(--bg);
+  border: 1px solid #d4d0ca;
+  padding: 28px 24px;
+  position: relative;
+  transition: all 0.3s;
+}
+.selloff-card:hover { transform: translateY(-4px); }
+.urgent-badge {
+  display: inline-block;
+  background: var(--red);
+  color: white;
+  font-size: 0.58rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 3px 8px;
+  margin-bottom: 12px;
+}
+.selloff-name {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+  margin-bottom: 6px;
+}
+.selloff-cond {
+  font-size: 0.65rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.selloff-price {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 900;
+  margin-bottom: 16px;
+}
+.selloff-actions { display: flex; gap: 8px; }
+
+/* ── WHY ── */
+.why {
+  padding: 100px 6%;
+  background: var(--bg);
+}
+.why-title {
+  font-family:'Unbounded',sans-serif;
+  font-size: clamp(28px,5vw,56px);
+  font-weight:900;
+  letter-spacing:-2px;
+  text-transform:uppercase;
+  margin-bottom:64px;
+}
+.why-list { display:flex; flex-direction:column; }
+.why-row {
+  display:grid;
+  grid-template-columns: 60px 1fr;
+  gap:32px;
+  align-items:start;
+  padding:32px 0;
+  border-bottom:1px solid #ccc;
+}
+.why-num {
+  font-family:'Unbounded',sans-serif;
+  font-size:0.65rem;
+  font-weight:700;
+  letter-spacing:3px;
+  color:var(--blue);
+  padding-top:4px;
+}
+.why-body h3 {
+  font-family:'Unbounded',sans-serif;
+  font-size: clamp(16px,2.5vw,24px);
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:-0.5px;
+  margin-bottom:10px;
+}
+.why-body p {
+  font-size:0.85rem;
+  color:var(--muted);
+  line-height:1.8;
+  font-weight:300;
+  max-width:560px;
+}
+
+/* ── TESTIMONIALS ── */
+.testimonials {
+  padding: 100px 6%;
+  background: var(--dark);
+}
+.testi-title {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(28px, 5vw, 56px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  text-transform: uppercase;
+  color: var(--white);
+  margin-bottom: 64px;
+}
+.testi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+.testi-card {
+  background: #111;
+  border: 1px solid #1a1a1a;
+  padding: 36px 28px;
+}
+.testi-stars {
+  color: #f4c430;
+  font-size: 0.85rem;
+  margin-bottom: 16px;
+  letter-spacing: 2px;
+}
+.testi-text {
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.8;
+  margin-bottom: 24px;
+  font-weight: 300;
+  font-style: italic;
+}
+.testi-name {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--white);
+}
+.testi-loc {
+  font-size: 0.68rem;
+  color: #555;
+  margin-top: 4px;
+}
+
+/* ── CONTACT ── */
+.contact {
+  padding: 100px 6%;
+  background: var(--bg2);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+.contact-left h2 {
+  font-family:'Unbounded',sans-serif;
+  font-size: clamp(32px,6vw,72px);
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:-2px;
+  line-height:1;
+  margin-bottom:48px;
+}
+.cinfo { margin-bottom:28px; }
+.cinfo-label {
+  font-size:0.65rem;
+  letter-spacing:4px;
+  text-transform:uppercase;
+  color:var(--muted);
+  font-weight:700;
+  margin-bottom:8px;
+}
+.cinfo-value {
+  font-size:0.95rem;
+  line-height:1.6;
+  font-weight:400;
+}
+.cinfo-value a {
+  color:var(--dark);
+  text-decoration:none;
+}
+.cinfo-value a:hover { color:var(--blue); }
+.wa-block {
+  background:var(--dark);
+  padding:40px;
+  margin-bottom:16px;
+}
+.wa-block h3 {
+  font-family:'Unbounded',sans-serif;
+  font-size:1.1rem;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:-0.5px;
+  color:var(--white);
+  margin-bottom:12px;
+}
+.wa-block p {
+  font-size:0.82rem;
+  color:#666;
+  line-height:1.7;
+  margin-bottom:28px;
+}
+.wa-cta {
+  display:inline-flex; align-items:center; gap:12px;
+  background:var(--green);
+  color:white;
+  font-family:'Space Grotesk',sans-serif;
+  font-size:0.78rem;
+  font-weight:700;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  padding:14px 28px;
+  text-decoration:none;
+  transition:opacity 0.2s;
+}
+.wa-cta:hover { opacity:0.85; }
+.wa-cta svg { width:18px; height:18px; fill:white; }
+.maps-block {
+  background:var(--bg);
+  border:1px solid #d4d0ca;
+  padding:40px;
+}
+.maps-block p {
+  font-size:0.65rem;
+  letter-spacing:4px;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:8px;
+}
+.maps-block h3 {
+  font-family:'Unbounded',sans-serif;
+  font-size:1.1rem;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:-0.5px;
+  margin-bottom:8px;
+}
+.maps-block address {
+  font-style:normal;
+  font-size:0.82rem;
+  color:var(--muted);
+  line-height:1.6;
+  margin-bottom:20px;
+}
+.maps-link {
+  font-size:0.72rem;
+  font-weight:700;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  text-decoration:none;
+  color:var(--blue);
+  border-bottom:1px solid currentColor;
+  padding-bottom:2px;
+}
+
+/* ── ABOUT ── */
+.about {
+  padding: 100px 6%;
+  background: var(--blue);
+  position: relative;
+  overflow: hidden;
+}
+.about-bg-text {
+  position: absolute;
+  bottom: -20px; right: 0;
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(80px, 15vw, 200px);
+  font-weight: 900;
+  color: rgba(255,255,255,0.05);
+  letter-spacing: -8px;
+  pointer-events: none;
+}
+.about h2 {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(28px, 5vw, 60px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  text-transform: uppercase;
+  color: var(--white);
+  line-height: 1;
+  margin-bottom: 28px;
+  max-width: 700px;
+}
+.about p {
+  font-size: 0.92rem;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.9;
+  max-width: 560px;
+  margin-bottom: 40px;
+}
+.about-slogan {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(20px, 3vw, 36px);
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--white);
+  opacity: 0.9;
+}
+.about-slogan span { color: rgba(255,255,255,0.3); margin: 0 16px; }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--dark);
+  padding: 40px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  border-top: 1px solid #1a1a1a;
+}
+.footer-brand {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--white);
+}
+.footer-brand span { color: var(--blue); }
+.footer-slogan {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.3);
+}
+.footer-slogan strong { color: var(--blue); }
+.footer-copy {
+  font-size: 0.68rem;
+  color: #444;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ── FLOAT WA ── */
+.float-wa {
+  position: fixed;
+  bottom: 32px; right: 32px;
+  width: 56px; height: 56px;
+  background: var(--green);
+  border-radius: 50%;
+  display:flex; align-items:center; justify-content:center;
+  z-index: 999;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+  transition: transform 0.2s;
+}
+.float-wa:hover { transform: scale(1.1); }
+.float-wa svg { width:28px; height:28px; fill:white; }
+
+/* ── ANIMATIONS ── */
+@keyframes riseIn {
+  from { opacity:0; transform:translateY(30px); }
+  to { opacity:1; transform:translateY(0); }
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ── CATALOG SECTION ── */
+.catalog {
+  padding: 100px 6%;
+  background: var(--bg);
+}
+.catalog-title {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(28px, 5vw, 56px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.catalog-sub {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 48px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.catalog-tabs {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+}
+.catalog-tab {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 12px 24px;
+  border: 1px solid #ccc;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: var(--muted);
+}
+.catalog-tab:hover, .catalog-tab.active {
+  background: var(--dark);
+  color: var(--white);
+  border-color: var(--dark);
+}
+.catalog-panel { display: none; }
+.catalog-panel.active { display: block; }
+.catalog-sub-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+.sub-tab {
+  font-size: 0.65rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 7px 14px;
+  border: 1px solid #ccc;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: var(--muted);
+}
+.sub-tab:hover, .sub-tab.active {
+  background: var(--blue);
+  color: var(--white);
+  border-color: var(--blue);
+}
+.catalog-products { display: flex; flex-direction: column; }
+.catalog-item {
+  display: grid;
+  grid-template-columns: 60px 1fr auto;
+  gap: 24px;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #d4d0ca;
+  text-decoration: none;
+  color: var(--dark);
+  transition: all 0.3s;
+}
+.catalog-item:hover { padding-left: 12px; }
+.catalog-item:hover .ci-name { color: var(--blue); }
+.ci-idx {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--muted);
+}
+.ci-name {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(14px, 2.5vw, 22px);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+  transition: color 0.3s;
+  margin-bottom: 4px;
+}
+.ci-spec {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.ci-right { text-align: right; }
+.ci-price-new {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 900;
+  display: block;
+  margin-bottom: 2px;
+}
+.ci-price-used {
+  font-size: 0.7rem;
+  color: var(--muted);
+  display: block;
+  margin-bottom: 4px;
+}
+.ci-tag {
+  font-size: 0.58rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 3px 7px;
+  display: inline-block;
+}
+.ci-tag.deal { background: var(--blue); color: white; }
+.ci-tag.hot { background: var(--red); color: white; }
+.ci-tag.premium { background: var(--dark); color: white; }
+.ci-tag.budget { background: #888; color: white; }
+.catalog-item.hidden { display: none; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .nav-right { display: none; }
+  .nav-ham { display: flex; }
+  .cat-grid { grid-template-columns: repeat(2, 1fr); }
+  .repairs-grid { grid-template-columns: repeat(2, 1fr); }
+  .sell-layout { grid-template-columns: 1fr; gap: 48px; }
+  .listings-grid { grid-template-columns: repeat(2, 1fr); }
+  .testi-grid { grid-template-columns: 1fr; }
+  .contact { grid-template-columns: 1fr; gap: 48px; }
+  .swap-layout { grid-template-columns: 1fr; }
+  .swap-mid { flex-direction: row; padding-top: 0; }
+  .selloff-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .cat-grid { grid-template-columns: repeat(2, 1fr); }
+  .repairs-grid { grid-template-columns: 1fr; }
+  .listings-grid { grid-template-columns: 1fr; }
+  .selloff-grid { grid-template-columns: 1fr; }
+  .prod-item { grid-template-columns: 60px 1fr; }
+  .prod-item-right { display: none; }
+  .catalog-item { grid-template-columns: 40px 1fr; }
+  .ci-right { display: none; }
+  .cursor { display: none; }
+  body { cursor: default; }
+  .booking-options { grid-template-columns: repeat(2, 1fr); }
+  .swap-layout { gap: 32px; }
+}
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+
+<!-- SLOGAN BAR -->
+<div class="slogan-bar">
+  <div class="slogan-bar-inner">
+    <span>We Sell</span><span class="dot">·</span>
+    <span>We Buy</span><span class="dot">·</span>
+    <span>We Fix</span><span class="dot">·</span>
+    <span>Samsung Store Uganda</span><span class="dot">·</span>
+    <span>William Street · Kampala</span><span class="dot">·</span>
+    <span>Call 0756 922 058</span><span class="dot">·</span>
+    <span>We Sell</span><span class="dot">·</span>
+    <span>We Buy</span><span class="dot">·</span>
+    <span>We Fix</span><span class="dot">·</span>
+    <span>Samsung Store Uganda</span><span class="dot">·</span>
+    <span>William Street · Kampala</span><span class="dot">·</span>
+    <span>Call 0756 922 058</span><span class="dot">·</span>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-mark">SAMSUNG<span>STORE</span> · UG</div>
+  <div class="nav-right">
+    <a href="#phones">Phones</a>
+    <a href="#catalog">Catalog</a>
+    <a href="#repairs">Repairs</a>
+    <a href="#sell">Sell</a>
+    <a href="#swaps">Swaps</a>
+    <a href="#contact">Contact</a>
+    <a href="https://wa.me/256756922058?text=Hello,%20I%20want%20to%20buy%20a%20Samsung%20product" class="nav-wa" target="_blank">WhatsApp →</a>
+  </div>
+  <div class="nav-ham" id="navHam" onclick="openMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="closeMenu()">✕</button>
+  <a href="#phones" onclick="closeMenu()">Phones</a>
+  <a href="#catalog" onclick="closeMenu()">Catalog</a>
+  <a href="#repairs" onclick="closeMenu()">Repairs</a>
+  <a href="#sell" onclick="closeMenu()">Sell</a>
+  <a href="#swaps" onclick="closeMenu()">Swaps</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+  <a href="https://wa.me/256756922058" target="_blank" style="color:var(--blue)">WhatsApp →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-num">S25</div>
+  <div class="hero-eyebrow">Samsung Store Uganda · William Street · Kampala</div>
+  <h1>THE FUTURE<em>IS SAMSUNG.</em></h1>
+  <div class="hero-slogan">We Sell<span class="dot-sep">·</span>We Buy<span class="dot-sep">·</span>We Fix</div>
+  <p class="hero-sub">Uganda's Samsung specialists. Galaxy phones, laptops, tablets, TVs, accessories — plus expert repairs, trade-ins, and sell-off deals. All genuine. All guaranteed.</p>
+  <div class="hero-actions">
+    <a href="https://wa.me/256756922058?text=Hello,%20I%20want%20to%20buy%20a%20Samsung%20phone" class="btn-dark" target="_blank">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp Order
+    </a>
+    <a href="#phones" class="btn-ghost">Browse Products</a>
+    <a href="#sell" class="btn-ghost">Sell Your Device</a>
+  </div>
+  <div class="hero-ticker">
+    <div class="ticker-inner">
+      <span>GALAXY S25</span><span class="dot">·</span>
+      <span>WE SELL · WE BUY · WE FIX</span><span class="dot">·</span>
+      <span>SCREEN REPAIR</span><span class="dot">·</span>
+      <span>GALAXY BOOK</span><span class="dot">·</span>
+      <span>SOFTWARE FIX</span><span class="dot">·</span>
+      <span>GALAXY TAB</span><span class="dot">·</span>
+      <span>BATTERY REPLACE</span><span class="dot">·</span>
+      <span>SAMSUNG TV</span><span class="dot">·</span>
+      <span>GENUINE PARTS</span><span class="dot">·</span>
+      <span>12-MONTH WARRANTY</span><span class="dot">·</span>
+      <span>FREE DELIVERY KAMPALA</span><span class="dot">·</span>
+      <span>SWAP & TOP-UP</span><span class="dot">·</span>
+      <span>GALAXY S25</span><span class="dot">·</span>
+      <span>WE SELL · WE BUY · WE FIX</span><span class="dot">·</span>
+      <span>SCREEN REPAIR</span><span class="dot">·</span>
+      <span>GALAXY BOOK</span><span class="dot">·</span>
+      <span>SOFTWARE FIX</span><span class="dot">·</span>
+      <span>GALAXY TAB</span><span class="dot">·</span>
+      <span>BATTERY REPLACE</span><span class="dot">·</span>
+      <span>SAMSUNG TV</span><span class="dot">·</span>
+      <span>GENUINE PARTS</span><span class="dot">·</span>
+      <span>12-MONTH WARRANTY</span><span class="dot">·</span>
+      <span>FREE DELIVERY KAMPALA</span><span class="dot">·</span>
+      <span>SWAP & TOP-UP</span><span class="dot">·</span>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories reveal">
+  <div class="cat-title">Shop By Category</div>
+  <div class="cat-grid">
+    <a href="#phones" class="cat-card">
+      <span class="cat-icon">📱</span>
+      <div class="cat-name">Phones</div>
+      <div class="cat-desc">Samsung Galaxy S, A, Z Series + iPhones & more</div>
+    </a>
+    <a href="#laptops" class="cat-card">
+      <span class="cat-icon">💻</span>
+      <div class="cat-name">Laptops</div>
+      <div class="cat-desc">Galaxy Book, HP, Dell & more</div>
+    </a>
+    <a href="#laptops" class="cat-card">
+      <span class="cat-icon">📺</span>
+      <div class="cat-name">Smart TVs</div>
+      <div class="cat-desc">Samsung QLED, Crystal & Frame TVs</div>
+    </a>
+    <a href="#phones" class="cat-card">
+      <span class="cat-icon">🎧</span>
+      <div class="cat-name">Accessories</div>
+      <div class="cat-desc">Chargers, buds, cases, screen guards</div>
+    </a>
+    <a href="#repairs" class="cat-card">
+      <span class="cat-icon">🔧</span>
+      <div class="cat-name">Repairs</div>
+      <div class="cat-desc">Screen, battery, software, water damage & more</div>
+    </a>
+    <a href="#sell" class="cat-card">
+      <span class="cat-icon">💰</span>
+      <div class="cat-name">Sell Your Device</div>
+      <div class="cat-desc">We buy used phones, laptops & tablets</div>
+    </a>
+    <a href="#swaps" class="cat-card">
+      <span class="cat-icon">🔄</span>
+      <div class="cat-name">Swaps & Top-Ups</div>
+      <div class="cat-desc">Trade in your old device & upgrade</div>
+    </a>
+    <a href="#selloff" class="cat-card">
+      <span class="cat-icon">🔥</span>
+      <div class="cat-name">Sell-Off Deals</div>
+      <div class="cat-desc">Urgent deals & clearance prices</div>
+    </a>
+  </div>
+</section>
+
+<!-- STATEMENT -->
+<section class="statement reveal">
+  <p>We don't just sell phones.<br><strong>We Sell. We Buy. We Fix.</strong> Every Samsung product in Uganda — genuine parts, real warranties, honest prices.</p>
+</section>
+
+<!-- PHONES -->
+<section class="products" id="phones">
+  <div class="prod-header">
+    <div class="prod-title">Galaxy<br>Phones</div>
+    <div class="prod-count">08 MODELS</div>
+  </div>
+  <div class="prod-filter">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="flagship">Flagship</button>
+    <button class="filter-btn" data-filter="midrange">Mid-Range</button>
+    <button class="filter-btn" data-filter="foldable">Foldable</button>
+    <button class="filter-btn" data-filter="iphone">iPhone</button>
+  </div>
+  <div class="prod-list" id="phonesGrid">
+
+    <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S25%20Ultra" class="prod-item" data-cat="flagship" target="_blank">
+      <div class="prod-item-idx">01</div>
+      <div class="prod-item-body">
+        <div class="prod-item-tag">FLAGSHIP · 2025 <span class="badge badge-hot">🔥 HOT</span></div>
+        <div class="prod-item-name">Galaxy S25 Ultra</div>
+        <div class="prod-item-desc">200MP · 12GB RAM · S Pen · 5000mAh · AI Camera</div>
+      </div>
+      <div class="prod-item-right">
+        <span class="prod-item-price">UGX 4,800,000</span>
+        <span class="prod-item-price-used">UK Used: UGX 3,200,000</span>
+        <span class="prod-item-arrow">→</span>
+      </div>
+    </a>
+
+    <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S25" class="prod-item" data-cat="flagship" target="_blank">
+      <div class="prod-item-idx">02</div>
+      <div class="prod-item-body">
+        <div class="prod-item-tag">FLAGSHIP · 2025 <span class="badge badge-deal">💎 BEST DEAL</span></div>
+        <div class="prod-item-name">Galaxy S25</div>
+        <div class="prod-item-desc">50MP · 12GB RAM · Snapdragon 8 Elite · Slim Design</div>
+      </div>
+      <div class="prod-item-right">
+        <span class="prod-item-price">UGX 3,200,000</span>
+        <span class="prod-item-price-used">UK Used: UGX 2,100,000</span>
+        <span class="prod-item-arrow">→</span>
+      </div>
+    </a>
+
+    <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S24%20Ultra" class="prod-item" data-cat="flagship" target="_blank">
+      <div class="prod-item-idx">03</div>
+      <div class="prod-item-body">
+        <div class="prod-item-tag">FLAGSHIP · 2024</div>
+        <div class="prod-item-name">Galaxy S24 Ultra</div>
+        <div class="prod-item-desc">200MP · 12GB RAM · S Pen · Titanium Frame · AI</div>
+      </div>
+      <div class="prod-item-right">
+        <span class="prod-item-price">UGX 4,200,000</span>
+        <span class="prod-item-price-used">UK Used: UGX 2,800,000</span>
+        <span class="prod-item-arrow">→</span>
+      </div>
+    </a>
+
+    <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A56" class="prod-item" data-cat="midrange" target="_blank">
+      <div class="prod-item-idx">04</div>
+      <div class="prod-item-body">
+        <div class="prod-item-tag">MID-RANGE · BEST SELLER <span class="badge badge-deal">💎 BEST DEAL</span></div>
+        <div class="prod-item-name">Galaxy A56 5G</div>
+        <div class="prod-item-desc">50MP · 8GB RAM · 5000mAh · 120Hz AMOLED</div>
+      </div>
+      <div class="prod-item-right">
+        <span class="prod-item-price">UGX 1,650,000</span>
+        <span class="prod-item-price-used">UK Used: UGX 1,100,000</span>
+        <span class="prod-item-arrow">→</span>
+      </div>
+    </a>
+
+    <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A36" class="prod-item" data-cat="midrange" target="_blank">
+      <div class="prod-item-idx">05</div>
+      <div class="prod-item-body">
+        <div class="prod-item-tag">MID-RANGE · 2025</div>
+        <div class="prod-item-name">Galaxy A36</div>
+        <div class="prod-item-desc">50MP · 6GB RAM · 5000mAh · 6.7-inch FHD+</div>
+      </div>
+      <div class="prod-item-right">
+        <span class="prod-item-price">UGX 1,200,000</span>
+        <span class="prod-item-price-used">UK Used: UGX 800,000</span>
+        <span class="prod-item-arrow">→</span>
+      </div>
+    </a>
+
+    <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A16" class="prod-item" data-cat="midrange" target="_blank">
+      <div class="prod-item-idx">06</div>
+      <div class="prod-item-body">
+        <div class="prod-item-tag">AFFORDABLE · POPULAR</div>
+        <div class="prod-item-name">Galaxy A16</div>
+        <div class="prod-item-desc">50MP · 4GB RAM · 5000mAh · 6.7-inch</div>
+      </div>
+      <div class="prod-item-right">
+        <span class="prod-item-price">UGX 750,000</span>
+        <span class="prod-item-price-used">UK Used: UGX 480,000</span>
+        <span class="prod-item-arrow">→</span>
+      </div>
+    </a>
+
+    <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Z%20Fold6" class="prod-item" data-cat="foldable" target="_blank">
+      <div class="prod-item-idx">07</div>
+      <div class="prod-item-body">
+        <div class="prod-item-tag">FOLDABLE · LUXURY <span class="badge badge-new">💎 PREMIUM</span></div>
+        <div class="prod-item-name">Galaxy Z Fold 6</div>
+        <div class="prod-item-desc">Foldable · 12GB RAM · Snapdragon 8 Gen 3 · 7.6"</div>
+      </div>
+      <div class="prod-item-right">
+        <span class="prod-item-price">UGX 7,500,000</span>
+        <span class="prod-item-price-used">UK Used: UGX 5,200,000</span>
+        <span class="prod-item-arrow">→</span>
+      </div>
+    </a>
+
+    <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20iPhone%2016%20Pro%20Max" class="prod-item" data-cat="iphone" target="_blank">
+      <div class="prod-item-idx">08</div>
+      <div class="prod-item-body">
+        <div class="prod-item-tag">APPLE · FLAGSHIP</div>
+        <div class="prod-item-name">iPhone 16 Pro Max</div>
+        <div class="prod-item-desc">48MP · A18 Pro · 6.9-inch ProMotion · Titanium</div>
+      </div>
+      <div class="prod-item-right">
+        <span class="prod-item-price">UGX 6,200,000</span>
+        <span class="prod-item-price-used">UK Used: UGX 4,100,000</span>
+        <span class="prod-item-arrow">→</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- BANNER -->
+<section class="banner reveal">
+  <div class="banner-bg">BOOK</div>
+  <h2>Galaxy Book<br>Laptops</h2>
+  <p>Premium Samsung laptops built for work, school, and everything in between. Ultra-thin, powerful, and connected to your Galaxy ecosystem.</p>
+  <a href="https://wa.me/256756922058?text=I%20want%20to%20buy%20a%20Samsung%20Galaxy%20Book%20laptop" class="btn-white" target="_blank">Order a Laptop →</a>
+</section>
+
+<!-- LAPTOPS -->
+<section class="products-dark" id="laptops">
+  <div class="prod-header">
+    <div class="prod-title">Laptops &<br>Tablets</div>
+    <div class="prod-count">06 MODELS</div>
+  </div>
+  <div class="prod-filter">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="laptop">Laptops</button>
+    <button class="filter-btn" data-filter="tablet">Tablets</button>
+    <button class="filter-btn" data-filter="tv">Smart TVs</button>
+  </div>
+  <div class="prod-list" id="laptopGrid">
+
+    <a href="https://wa.me/256756922058?text=I%20want%20to%20buy%20Samsung%20Galaxy%20Book4%20Pro" class="prod-item" data-cat="laptop" target="_blank">
+      <div class="prod-item-idx">01</div>
+      <div class="prod-item-body">
+        <div class="prod-item-tag">LAPTOP · PREMIUM</div>
+        <div class="prod-item-name">Galaxy Book4 Pro</div>
+        <div class="prod-item-desc">Intel Core Ultra 7 · 16GB RAM · 512GB SSD · AMOLED</div>
+      </div>
+      <div class="prod-item-right">
+        <span class="prod-item-price">UGX 4,200,000</span>
+        <span class="prod-item-price-used">UK Used: UGX 2,900,000</span>
+        <span class="prod-item-arrow">→</span>
+      </div>
+    </a>
+
+    <a href="https://wa.me/256756922058?text=I%20want%20to%20buy%20Samsung%20Galaxy%20Book4" class="prod-item" data-cat="laptop" target="_blank">
+      <div class="prod-item-idx">02</div>
+      <div class="prod-item-body">
+        <div class="prod-item-tag">LAPTOP · EVERYDAY</div>
+        <div class="prod-item-name">Galaxy Book4</div>
+        <div class="prod-item-desc">Intel Core 5 · 8GB RAM · 256GB SSD · 15.6"</div>
+      </div>
+      <div class="prod-item-right">
+        <span class="prod-item-price">UGX 2,800,000</span>
+        <span class="prod-item-price-used">UK Used: UGX 1,850,000</span>
+        <span class="prod-item-arrow">→</span>
+      </div>
+    </a>
+
+    <a href="https://wa.me/256756922058?text=I%20want%20to%20buy%20Samsung%20Galaxy%20Tab%20S10+" class="prod-item" data-cat="tablet" target="_blank">
+      <div class="prod-item-idx">03</div>
+      <div class="prod-item-body">
+        <div class="prod-item-tag">TABLET · 2024 <span class="badge badge-deal">💎 BEST DEAL</span></div>
+        <div class="prod-item-name">Galaxy Tab S10+</div>
+        <div class="prod-item-desc">12.4" AMOLED · 12GB RAM · S Pen Included · 5G</div>
+      </div>
+      <div class="prod-item-right">
+        <span class="prod-item-price">UGX 3,100,000</span>
+        <span class="prod-item-price-used">UK Used: UGX 2,000,000</span>
+        <span class="prod-item-arrow">→</span>
+      </div>
+    </a>
+
+    <a href="https://wa.me/256756922058?text=I%20want%20to%20buy%20Samsung%20Galaxy%20Tab%20A9" class="prod-item" data-cat="tablet" target="_blank">
+      <div class="prod-item-idx">04</div>
+      <div class="prod-item-body">
+        <div class="prod-item-tag">TABLET · AFFORDABLE</div>
+        <div class="prod-item-name">Galaxy Tab A9</div>
+        <div class="prod-item-desc">8.7" LCD · 4GB RAM · 64GB · Kids & Work Ready</div>
+      </div>
+      <div class="prod-item-right">
+        <span class="prod-item-price">UGX 950,000</span>
+        <span class="prod-item-price-used">UK Used: UGX 620,000</span>
+        <span class="prod-item-arrow">→</span>
+      </div>
+    </a>
+
+    <a href="https://wa.me/256756922058?text=I%20want%20to%20buy%20Samsung%2065%20inch%20QLED%20TV" class="prod-item" data-cat="tv" target="_blank">
+      <div class="prod-item-idx">05</div>
+      <div class="prod-item-body">
+        <div class="prod-item-tag">SMART TV · QLED</div>
+        <div class="prod-item-name">Samsung 65" QLED Q70</div>
+        <div class="prod-item-desc">4K QLED · HDR · Tizen OS · Gaming Mode · 2024</div>
+      </div>
+      <div class="prod-item-right">
+        <span class="prod-item-price">UGX 3,800,000</span>
+        <span class="prod-item-arrow">→</span>
+      </div>
+    </a>
+
+    <a href="https://wa.me/256756922058?text=I%20want%20to%20buy%20Samsung%2043%20inch%20Crystal%20TV" class="prod-item" data-cat="tv" target="_blank">
+      <div class="prod-item-idx">06</div>
+      <div class="prod-item-body">
+        <div class="prod-item-tag">SMART TV · CRYSTAL</div>
+        <div class="prod-item-name">Samsung 43" Crystal 4K</div>
+        <div class="prod-item-desc">Crystal UHD · Smart Hub · AirSlim · 2024</div>
+      </div>
+      <div class="prod-item-right">
+        <span class="prod-item-price">UGX 1,600,000</span>
+        <span class="prod-item-arrow">→</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- REPAIRS -->
+<section class="repairs" id="repairs">
+  <div class="repairs-header">
+    <div class="repairs-title">Samsung<br>Repairs</div>
+    <div class="repairs-sub">10 Services Available</div>
+  </div>
+  <div class="repairs-grid">
+    <a href="https://wa.me/256756922058?text=I%20need%20Samsung%20screen%20replacement" class="repair-card" target="_blank">
+      <span class="repair-icon">📱</span>
+      <div class="repair-name">Screen Replacement</div>
+      <div class="repair-desc">Cracked or broken screen? We replace Samsung screens — all models — with genuine AMOLED and LCD panels. Looks brand new.</div>
+      <div class="repair-price">FROM UGX 120,000</div>
+      <div class="repair-time">⏱ Ready in 1–2 Hours</div>
+    </a>
+    <a href="https://wa.me/256756922058?text=I%20need%20Samsung%20battery%20replacement" class="repair-card" target="_blank">
+      <span class="repair-icon">🔋</span>
+      <div class="repair-name">Battery Replacement</div>
+      <div class="repair-desc">Phone dying fast? We fit a genuine Samsung battery and your phone will last all day again. Works for all Galaxy models.</div>
+      <div class="repair-price">FROM UGX 80,000</div>
+      <div class="repair-time">⏱ Ready in 1 Hour</div>
+    </a>
+    <a href="https://wa.me/256756922058?text=I%20need%20Samsung%20software%20repair" class="repair-card" target="_blank">
+      <span class="repair-icon">💻</span>
+      <div class="repair-name">Software Repair & Flash</div>
+      <div class="repair-desc">Phone stuck, hanging, not starting, or showing errors? We re-flash and repair Samsung software — fast and safe.</div>
+      <div class="repair-price">FROM UGX 50,000</div>
+      <div class="repair-time">⏱ Same Day</div>
+    </a>
+    <a href="https://wa.me/256756922058?text=I%20need%20Samsung%20unlock%20service" class="repair-card" target="_blank">
+      <span class="repair-icon">🔓</span>
+      <div class="repair-name">Network & SIM Unlock</div>
+      <div class="repair-desc">Got a UK or US Samsung phone locked to a network? We unlock it officially so it works on MTN, Airtel, and all Uganda networks.</div>
+      <div class="repair-price">FROM UGX 40,000</div>
+      <div class="repair-time">⏱ 30 Minutes</div>
+    </a>
+    <a href="https://wa.me/256756922058?text=I%20need%20Samsung%20charging%20port%20repair" class="repair-card" target="_blank">
+      <span class="repair-icon">🔌</span>
+      <div class="repair-name">Charging Port Repair</div>
+      <div class="repair-desc">Phone not charging or loose port? We replace the USB-C charging port with genuine Samsung parts. No more charging problems.</div>
+      <div class="repair-price">FROM UGX 60,000</div>
+      <div class="repair-time">⏱ 1–2 Hours</div>
+    </a>
+    <a href="https://wa.me/256756922058?text=I%20need%20Samsung%20camera%20repair" class="repair-card" target="_blank">
+      <span class="repair-icon">📷</span>
+      <div class="repair-name">Camera Repair</div>
+      <div class="repair-desc">Blurry, cracked, or non-working camera? We replace Samsung camera modules — front and back — restoring full photo and video quality.</div>
+      <div class="repair-price">FROM UGX 90,000</div>
+      <div class="repair-time">⏱ 1–3 Hours</div>
+    </a>
+    <a href="https://wa.me/256756922058?text=I%20need%20Samsung%20water%20damage%20repair" class="repair-card" target="_blank">
+      <span class="repair-icon">💧</span>
+      <div class="repair-name">Water Damage Repair</div>
+      <div class="repair-desc">Phone fell in water? Bring it in immediately. We clean, dry, and restore water-damaged Samsung phones using professional tools.</div>
+      <div class="repair-price">FROM UGX 100,000</div>
+      <div class="repair-time">⏱ Same Day</div>
+    </a>
+    <a href="https://wa.me/256756922058?text=I%20need%20Samsung%20data%20recovery" class="repair-card" target="_blank">
+      <span class="repair-icon">💾</span>
+      <div class="repair-name">Data Recovery</div>
+      <div class="repair-desc">Lost your photos, contacts, or files? We recover data from Samsung phones and laptops — even from damaged or dead devices.</div>
+      <div class="repair-price">FROM UGX 70,000</div>
+      <div class="repair-time">⏱ 24–48 Hours</div>
+    </a>
+    <a href="https://wa.me/256756922058?text=I%20need%20Samsung%20back%20glass%20repair" class="repair-card" target="_blank">
+      <span class="repair-icon">🪟</span>
+      <div class="repair-name">Back Glass Replacement</div>
+      <div class="repair-desc">Cracked back glass on your Galaxy S or Note? We replace it with genuine Samsung glass so your phone looks perfect again.</div>
+      <div class="repair-price">FROM UGX 80,000</div>
+      <div class="repair-time">⏱ 2–3 Hours</div>
+    </a>
+    <a href="https://wa.me/256756922058?text=I%20need%20Samsung%20laptop%20repair" class="repair-card" target="_blank">
+      <span class="repair-icon">🖥️</span>
+      <div class="repair-name">Samsung Laptop Repair</div>
+      <div class="repair-desc">Galaxy Book not starting, screen broken, or running slow? We diagnose and fix all Samsung laptop hardware and software issues.</div>
+      <div class="repair-price">FROM UGX 150,000</div>
+      <div class="repair-time">⏱ 1–3 Days</div>
+    </a>
+  </div>
+</section>
+
+<!-- SMART REPAIR BOOKING -->
+<section class="repair-booking" id="book-repair">
+  <div class="booking-title">Smart Repair<br>Booking</div>
+  <div class="booking-sub">7 Steps · Instant WhatsApp Request</div>
+  <div class="booking-progress">
+    <div class="bp-step active" id="bp1">1 · Device</div>
+    <div class="bp-step" id="bp2">2 · Brand</div>
+    <div class="bp-step" id="bp3">3 · Model</div>
+    <div class="bp-step" id="bp4">4 · Issue</div>
+    <div class="bp-step" id="bp5">5 · Causes</div>
+    <div class="bp-step" id="bp6">6 · Cost</div>
+    <div class="bp-step" id="bp7">7 · Book</div>
+  </div>
+
+  <!-- Step 1: Device -->
+  <div class="booking-panel active" id="step1">
+    <h3>What type of device?</h3>
+    <div class="booking-options">
+      <div class="booking-option" onclick="selectOption('device','Phone','step1')"><span class="opt-icon">📱</span>Phone</div>
+      <div class="booking-option" onclick="selectOption('device','Laptop','step1')"><span class="opt-icon">💻</span>Laptop</div>
+      <div class="booking-option" onclick="selectOption('device','TV','step1')"><span class="opt-icon">📺</span>TV</div>
+      <div class="booking-option" onclick="selectOption('device','Tablet','step1')"><span class="opt-icon">⬛</span>Tablet</div>
+    </div>
+    <div class="booking-nav">
+      <button class="btn-blue" onclick="nextStep(1)">Next →</button>
+    </div>
+  </div>
+
+  <!-- Step 2: Brand -->
+  <div class="booking-panel" id="step2">
+    <h3>Select the brand</h3>
+    <div class="booking-options">
+      <div class="booking-option" onclick="selectOption('brand','Samsung','step2')"><span class="opt-icon">📱</span>Samsung</div>
+      <div class="booking-option" onclick="selectOption('brand','Apple','step2')"><span class="opt-icon">🍎</span>Apple</div>
+      <div class="booking-option" onclick="selectOption('brand','HP','step2')"><span class="opt-icon">💻</span>HP</div>
+      <div class="booking-option" onclick="selectOption('brand','LG','step2')"><span class="opt-icon">📺</span>LG</div>
+      <div class="booking-option" onclick="selectOption('brand','Tecno','step2')"><span class="opt-icon">📱</span>Tecno</div>
+      <div class="booking-option" onclick="selectOption('brand','Infinix','step2')"><span class="opt-icon">📱</span>Infinix</div>
+      <div class="booking-option" onclick="selectOption('brand','Dell','step2')"><span class="opt-icon">💻</span>Dell</div>
+      <div class="booking-option" onclick="selectOption('brand','Other','step2')"><span class="opt-icon">🔧</span>Other</div>
+    </div>
+    <div class="booking-nav">
+      <button class="btn-outline" onclick="prevStep(2)">← Back</button>
+      <button class="btn-blue" onclick="nextStep(2)">Next →</button>
+    </div>
+  </div>
+
+  <!-- Step 3: Model -->
+  <div class="booking-panel" id="step3">
+    <h3>Enter or select your model</h3>
+    <input type="text" class="booking-select" id="modelInput" placeholder="e.g. Galaxy S23 Ultra, iPhone 14, HP Pavilion..." style="display:block;margin-bottom:16px;">
+    <div class="booking-nav">
+      <button class="btn-outline" onclick="prevStep(3)">← Back</button>
+      <button class="btn-blue" onclick="nextStep(3)">Next →</button>
+    </div>
+  </div>
+
+  <!-- Step 4: Issue -->
+  <div class="booking-panel" id="step4">
+    <h3>What is the issue?</h3>
+    <div class="booking-options">
+      <div class="booking-option" onclick="selectOption('issue','Screen Broken','step4')"><span class="opt-icon">💥</span>Screen Broken</div>
+      <div class="booking-option" onclick="selectOption('issue','Not Charging','step4')"><span class="opt-icon">🔌</span>Not Charging</div>
+      <div class="booking-option" onclick="selectOption('issue','Battery Issues','step4')"><span class="opt-icon">🔋</span>Battery Issues</div>
+      <div class="booking-option" onclick="selectOption('issue','No Display','step4')"><span class="opt-icon">⬛</span>No Display</div>
+      <div class="booking-option" onclick="selectOption('issue','Water Damage','step4')"><span class="opt-icon">💧</span>Water Damage</div>
+      <div class="booking-option" onclick="selectOption('issue','Software Error','step4')"><span class="opt-icon">⚙️</span>Software Error</div>
+      <div class="booking-option" onclick="selectOption('issue','Camera Fault','step4')"><span class="opt-icon">📷</span>Camera Fault</div>
+      <div class="booking-option" onclick="selectOption('issue','Other','step4')"><span class="opt-icon">🔧</span>Other</div>
+    </div>
+    <div class="booking-nav">
+      <button class="btn-outline" onclick="prevStep(4)">← Back</button>
+      <button class="btn-blue" onclick="nextStep(4)">Next →</button>
+    </div>
+  </div>
+
+  <!-- Step 5: Possible Causes -->
+  <div class="booking-panel" id="step5">
+    <h3>Possible causes</h3>
+    <div class="booking-result" id="causesBox">
+      <h4>Diagnosis</h4>
+      <p id="causesText">Based on your description, the most common causes for this issue include physical impact damage, connector failure, or software corruption. Our technicians will perform a full check when you bring it in.</p>
+    </div>
+    <div class="booking-nav">
+      <button class="btn-outline" onclick="prevStep(5)">← Back</button>
+      <button class="btn-blue" onclick="nextStep(5)">Next →</button>
+    </div>
+  </div>
+
+  <!-- Step 6: Cost Estimate -->
+  <div class="booking-panel" id="step6">
+    <h3>Estimated repair cost</h3>
+    <div class="booking-result" id="costBox">
+      <h4>Cost Estimate</h4>
+      <p>Based on your device and issue, here is our estimated repair range:</p>
+      <div class="cost-range" id="costRange">UGX 80,000 – 180,000</div>
+      <p style="font-size:0.75rem;color:#555">Final price confirmed after physical inspection. Diagnosis is always FREE.</p>
+    </div>
+    <div class="booking-nav">
+      <button class="btn-outline" onclick="prevStep(6)">← Back</button>
+      <button class="btn-blue" onclick="nextStep(6)">Next →</button>
+    </div>
+  </div>
+
+  <!-- Step 7: Book via WhatsApp -->
+  <div class="booking-panel" id="step7">
+    <h3>Send repair request</h3>
+    <div class="booking-result">
+      <h4>Your Repair Summary</h4>
+      <p id="summaryText">Loading summary...</p>
+    </div>
+    <div class="booking-nav">
+      <button class="btn-outline" onclick="prevStep(7)">← Back</button>
+      <a id="bookWaBtn" href="#" class="btn-blue" target="_blank" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Book on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- REPAIR BANNER -->
+<div class="repair-banner reveal">
+  <div>
+    <h3>Not Sure What's<br>Wrong?</h3>
+    <p>Bring it in or WhatsApp us. We'll diagnose your Samsung for FREE and tell you exactly what it needs.</p>
+  </div>
+  <a href="https://wa.me/256756922058?text=I%20need%20a%20Samsung%20repair%20diagnosis" class="btn-white" target="_blank">Book a Free Diagnosis →</a>
+</div>
+
+<!-- FULL SAMSUNG CATALOG -->
+<section class="catalog" id="catalog">
+  <div class="catalog-title">Full Samsung<br>Catalog</div>
+  <div class="catalog-sub">Complete S, A, Z Series · All Models · New & UK Used</div>
+
+  <div class="catalog-tabs">
+    <button class="catalog-tab active" onclick="showCatalog('s-series',this)">S Series</button>
+    <button class="catalog-tab" onclick="showCatalog('a-series',this)">A Series</button>
+    <button class="catalog-tab" onclick="showCatalog('z-series',this)">Z Series</button>
+    <button class="catalog-tab" onclick="showCatalog('note-series',this)">Note Series</button>
+    <button class="catalog-tab" onclick="showCatalog('tablets-cat',this)">Tablets</button>
+  </div>
+
+  <!-- S Series -->
+  <div class="catalog-panel active" id="s-series">
+    <div class="catalog-sub-tabs">
+      <button class="sub-tab active" onclick="filterCatalog('s-series','all',this)">All</button>
+      <button class="sub-tab" onclick="filterCatalog('s-series','new',this)">Brand New</button>
+      <button class="sub-tab" onclick="filterCatalog('s-series','used',this)">UK Used</button>
+      <button class="sub-tab" onclick="filterCatalog('s-series','flagship',this)">Flagship</button>
+    </div>
+    <div class="catalog-products" id="s-series-products">
+      <!-- S26 Series -->
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S26%20Ultra" class="catalog-item" data-cond="new" data-tier="flagship" target="_blank"><div class="ci-idx">01</div><div><div class="ci-name">Galaxy S26 Ultra <span class="ci-tag premium">💎 Premium</span></div><div class="ci-spec">200MP · 16GB RAM · S Pen · AI · 5000mAh · Upcoming 2026</div></div><div class="ci-right"><span class="ci-price-new">UGX ~5,200,000</span><span class="ci-price-used">Pre-order</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S26+" class="catalog-item" data-cond="new" data-tier="flagship" target="_blank"><div class="ci-idx">02</div><div><div class="ci-name">Galaxy S26+ <span class="ci-tag premium">💎 Premium</span></div><div class="ci-spec">50MP · 12GB RAM · Upcoming 2026</div></div><div class="ci-right"><span class="ci-price-new">UGX ~4,200,000</span><span class="ci-price-used">Pre-order</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S26" class="catalog-item" data-cond="new" data-tier="flagship" target="_blank"><div class="ci-idx">03</div><div><div class="ci-name">Galaxy S26 <span class="ci-tag premium">💎 Premium</span></div><div class="ci-spec">50MP · 12GB RAM · Upcoming 2026</div></div><div class="ci-right"><span class="ci-price-new">UGX ~3,500,000</span><span class="ci-price-used">Pre-order</span></div></a>
+      <!-- S25 Series -->
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S25%20Ultra" class="catalog-item" data-cond="new" data-tier="flagship" target="_blank"><div class="ci-idx">04</div><div><div class="ci-name">Galaxy S25 Ultra <span class="ci-tag hot">🔥 Best Deal</span></div><div class="ci-spec">200MP · 12GB RAM · S Pen · AI Camera · Snapdragon 8 Elite</div></div><div class="ci-right"><span class="ci-price-new">UGX 4,800,000</span><span class="ci-price-used">UK Used: 3,200,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S25+" class="catalog-item" data-cond="new" data-tier="flagship" target="_blank"><div class="ci-idx">05</div><div><div class="ci-name">Galaxy S25+ <span class="ci-tag deal">💎 Best Deal</span></div><div class="ci-spec">50MP · 12GB RAM · 6.7" QHD+ · Snapdragon 8 Elite</div></div><div class="ci-right"><span class="ci-price-new">UGX 3,800,000</span><span class="ci-price-used">UK Used: 2,500,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S25" class="catalog-item" data-cond="new" data-tier="flagship" target="_blank"><div class="ci-idx">06</div><div><div class="ci-name">Galaxy S25 <span class="ci-tag deal">💎 Best Deal</span></div><div class="ci-spec">50MP · 12GB RAM · Slim Design · 4000mAh</div></div><div class="ci-right"><span class="ci-price-new">UGX 3,200,000</span><span class="ci-price-used">UK Used: 2,100,000</span></div></a>
+      <!-- S24 Series -->
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S24%20Ultra" class="catalog-item" data-cond="both" data-tier="flagship" target="_blank"><div class="ci-idx">07</div><div><div class="ci-name">Galaxy S24 Ultra</div><div class="ci-spec">200MP · 12GB RAM · S Pen · Titanium Frame · AI</div></div><div class="ci-right"><span class="ci-price-new">UGX 4,200,000</span><span class="ci-price-used">UK Used: 2,800,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S24+" class="catalog-item" data-cond="both" data-tier="flagship" target="_blank"><div class="ci-idx">08</div><div><div class="ci-name">Galaxy S24+</div><div class="ci-spec">50MP · 12GB RAM · 6.7" QHD+ · Snapdragon 8 Gen 3</div></div><div class="ci-right"><span class="ci-price-new">UGX 3,400,000</span><span class="ci-price-used">UK Used: 2,200,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S24" class="catalog-item" data-cond="both" data-tier="flagship" target="_blank"><div class="ci-idx">09</div><div><div class="ci-name">Galaxy S24</div><div class="ci-spec">50MP · 8GB RAM · Snapdragon 8 Gen 3 · AI</div></div><div class="ci-right"><span class="ci-price-new">UGX 2,800,000</span><span class="ci-price-used">UK Used: 1,800,000</span></div></a>
+      <!-- S23 Series -->
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S23%20Ultra" class="catalog-item" data-cond="both" data-tier="flagship" target="_blank"><div class="ci-idx">10</div><div><div class="ci-name">Galaxy S23 Ultra <span class="ci-tag deal">💎 Best Deal</span></div><div class="ci-spec">200MP · 12GB RAM · S Pen · Snapdragon 8 Gen 2</div></div><div class="ci-right"><span class="ci-price-new">UGX 3,600,000</span><span class="ci-price-used">UK Used: 2,200,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S23+" class="catalog-item" data-cond="both" data-tier="flagship" target="_blank"><div class="ci-idx">11</div><div><div class="ci-name">Galaxy S23+</div><div class="ci-spec">50MP · 8GB RAM · 6.6" AMOLED · 4700mAh</div></div><div class="ci-right"><span class="ci-price-new">UGX 2,800,000</span><span class="ci-price-used">UK Used: 1,700,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S23" class="catalog-item" data-cond="both" data-tier="flagship" target="_blank"><div class="ci-idx">12</div><div><div class="ci-name">Galaxy S23</div><div class="ci-spec">50MP · 8GB RAM · Compact · Snapdragon 8 Gen 2</div></div><div class="ci-right"><span class="ci-price-new">UGX 2,200,000</span><span class="ci-price-used">UK Used: 1,400,000</span></div></a>
+      <!-- S22 Series -->
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S22%20Ultra" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">13</div><div><div class="ci-name">Galaxy S22 Ultra <span class="ci-tag budget">⚡ Budget Option</span></div><div class="ci-spec">108MP · 12GB RAM · S Pen · Snapdragon 8 Gen 1</div></div><div class="ci-right"><span class="ci-price-new">UGX 2,800,000</span><span class="ci-price-used">UK Used: 1,600,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S22+" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">14</div><div><div class="ci-name">Galaxy S22+</div><div class="ci-spec">50MP · 8GB RAM · 6.6" AMOLED · 4500mAh</div></div><div class="ci-right"><span class="ci-price-new">UGX 2,200,000</span><span class="ci-price-used">UK Used: 1,200,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S22" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">15</div><div><div class="ci-name">Galaxy S22</div><div class="ci-spec">50MP · 8GB RAM · Compact 6.1" · Snapdragon 8 Gen 1</div></div><div class="ci-right"><span class="ci-price-new">UGX 1,700,000</span><span class="ci-price-used">UK Used: 950,000</span></div></a>
+      <!-- S21 Series -->
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S21%20Ultra" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">16</div><div><div class="ci-name">Galaxy S21 Ultra <span class="ci-tag budget">⚡ Budget Option</span></div><div class="ci-spec">108MP · 12GB RAM · S Pen Support · Exynos 2100</div></div><div class="ci-right"><span class="ci-price-new">UGX 2,100,000</span><span class="ci-price-used">UK Used: 1,200,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S21+" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">17</div><div><div class="ci-name">Galaxy S21+</div><div class="ci-spec">64MP · 8GB RAM · 6.7" AMOLED · 4800mAh</div></div><div class="ci-right"><span class="ci-price-new">UGX 1,700,000</span><span class="ci-price-used">UK Used: 950,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S21" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">18</div><div><div class="ci-name">Galaxy S21</div><div class="ci-spec">64MP · 8GB RAM · 6.2" AMOLED · Exynos 2100</div></div><div class="ci-right"><span class="ci-price-new">UGX 1,400,000</span><span class="ci-price-used">UK Used: 780,000</span></div></a>
+      <!-- S20 Series -->
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S20%20Ultra" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">19</div><div><div class="ci-name">Galaxy S20 Ultra</div><div class="ci-spec">108MP · 12GB RAM · 100x Space Zoom · 5G</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 950,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S20+" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">20</div><div><div class="ci-name">Galaxy S20+</div><div class="ci-spec">64MP · 8GB RAM · 6.7" AMOLED · 4500mAh</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 750,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S20" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">21</div><div><div class="ci-name">Galaxy S20</div><div class="ci-spec">64MP · 8GB RAM · 6.2" · Exynos 990</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 600,000</span></div></a>
+      <!-- S10 Series -->
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S10+" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">22</div><div><div class="ci-name">Galaxy S10+ <span class="ci-tag budget">⚡ Budget Option</span></div><div class="ci-spec">16MP · 8GB RAM · 6.4" AMOLED · Exynos 9820</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 480,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S10" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">23</div><div><div class="ci-name">Galaxy S10</div><div class="ci-spec">12MP · 8GB RAM · 6.1" AMOLED · Wireless Charging</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 400,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S10e" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">24</div><div><div class="ci-name">Galaxy S10e</div><div class="ci-spec">12MP · 6GB RAM · 5.8" Compact · Snapdragon 855</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 320,000</span></div></a>
+      <!-- S9 Series -->
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S9+" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">25</div><div><div class="ci-name">Galaxy S9+</div><div class="ci-spec">12MP Dual · 6GB RAM · 6.2" AMOLED · Exynos 9810</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 280,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S9" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">26</div><div><div class="ci-name">Galaxy S9</div><div class="ci-spec">12MP · 4GB RAM · 5.8" Super AMOLED · Iris Scanner</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 220,000</span></div></a>
+      <!-- S8 Series -->
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S8+" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">27</div><div><div class="ci-name">Galaxy S8+</div><div class="ci-spec">12MP · 4GB RAM · 6.2" Infinity Display · Exynos 8895</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 180,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20S8" class="catalog-item" data-cond="used" data-tier="flagship" target="_blank"><div class="ci-idx">28</div><div><div class="ci-name">Galaxy S8</div><div class="ci-spec">12MP · 4GB RAM · 5.8" Infinity Display · Bixby</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 150,000</span></div></a>
+    </div>
+  </div>
+
+  <!-- A Series -->
+  <div class="catalog-panel" id="a-series">
+    <div class="catalog-sub-tabs">
+      <button class="sub-tab active" onclick="filterCatalog('a-series','all',this)">All</button>
+      <button class="sub-tab" onclick="filterCatalog('a-series','new',this)">Brand New</button>
+      <button class="sub-tab" onclick="filterCatalog('a-series','used',this)">UK Used</button>
+    </div>
+    <div class="catalog-products" id="a-series-products">
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A56" class="catalog-item" data-cond="new" target="_blank"><div class="ci-idx">01</div><div><div class="ci-name">Galaxy A56 5G <span class="ci-tag hot">🔥 Best Seller</span></div><div class="ci-spec">50MP · 8GB RAM · 5000mAh · 120Hz AMOLED · 2025</div></div><div class="ci-right"><span class="ci-price-new">UGX 1,650,000</span><span class="ci-price-used">UK Used: 1,100,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A36" class="catalog-item" data-cond="new" target="_blank"><div class="ci-idx">02</div><div><div class="ci-name">Galaxy A36</div><div class="ci-spec">50MP · 6GB RAM · 5000mAh · 6.7" FHD+ · 2025</div></div><div class="ci-right"><span class="ci-price-new">UGX 1,200,000</span><span class="ci-price-used">UK Used: 800,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A26" class="catalog-item" data-cond="new" target="_blank"><div class="ci-idx">03</div><div><div class="ci-name">Galaxy A26</div><div class="ci-spec">50MP · 6GB RAM · 5000mAh · 2025</div></div><div class="ci-right"><span class="ci-price-new">UGX 920,000</span><span class="ci-price-used">UK Used: 620,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A16" class="catalog-item" data-cond="new" target="_blank"><div class="ci-idx">04</div><div><div class="ci-name">Galaxy A16 <span class="ci-tag budget">⚡ Budget Pick</span></div><div class="ci-spec">50MP · 4GB RAM · 5000mAh · 6.7" · 2024</div></div><div class="ci-right"><span class="ci-price-new">UGX 750,000</span><span class="ci-price-used">UK Used: 480,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A25" class="catalog-item" data-cond="both" target="_blank"><div class="ci-idx">05</div><div><div class="ci-name">Galaxy A25</div><div class="ci-spec">50MP · 6GB RAM · 5000mAh · 120Hz AMOLED</div></div><div class="ci-right"><span class="ci-price-new">UGX 850,000</span><span class="ci-price-used">UK Used: 560,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A24" class="catalog-item" data-cond="both" target="_blank"><div class="ci-idx">06</div><div><div class="ci-name">Galaxy A24</div><div class="ci-spec">50MP · 4GB RAM · 5000mAh · 6.5" FHD+</div></div><div class="ci-right"><span class="ci-price-new">UGX 780,000</span><span class="ci-price-used">UK Used: 500,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A23" class="catalog-item" data-cond="both" target="_blank"><div class="ci-idx">07</div><div><div class="ci-name">Galaxy A23</div><div class="ci-spec">50MP · 4GB RAM · 5000mAh · Snapdragon 680</div></div><div class="ci-right"><span class="ci-price-new">UGX 680,000</span><span class="ci-price-used">UK Used: 420,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A22" class="catalog-item" data-cond="used" target="_blank"><div class="ci-idx">08</div><div><div class="ci-name">Galaxy A22</div><div class="ci-spec">48MP · 4GB RAM · 5000mAh · 6.4" Super AMOLED</div></div><div class="ci-right"><span class="ci-price-new">UGX 560,000</span><span class="ci-price-used">UK Used: 350,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A21s" class="catalog-item" data-cond="used" target="_blank"><div class="ci-idx">09</div><div><div class="ci-name">Galaxy A21s <span class="ci-tag budget">⚡ Budget</span></div><div class="ci-spec">48MP · 3GB RAM · 5000mAh · Exynos 850</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 280,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A15" class="catalog-item" data-cond="new" target="_blank"><div class="ci-idx">10</div><div><div class="ci-name">Galaxy A15 <span class="ci-tag budget">⚡ Budget Pick</span></div><div class="ci-spec">50MP · 4GB RAM · 5000mAh · 6.5" Super AMOLED</div></div><div class="ci-right"><span class="ci-price-new">UGX 620,000</span><span class="ci-price-used">UK Used: 400,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A14" class="catalog-item" data-cond="both" target="_blank"><div class="ci-idx">11</div><div><div class="ci-name">Galaxy A14</div><div class="ci-spec">50MP · 4GB RAM · 5000mAh · 6.6" LCD</div></div><div class="ci-right"><span class="ci-price-new">UGX 550,000</span><span class="ci-price-used">UK Used: 350,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A13" class="catalog-item" data-cond="used" target="_blank"><div class="ci-idx">12</div><div><div class="ci-name">Galaxy A13</div><div class="ci-spec">50MP · 4GB RAM · 5000mAh · Exynos 850</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 300,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A12" class="catalog-item" data-cond="used" target="_blank"><div class="ci-idx">13</div><div><div class="ci-name">Galaxy A12</div><div class="ci-spec">48MP · 3GB RAM · 5000mAh · Helio P35</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 240,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A11" class="catalog-item" data-cond="used" target="_blank"><div class="ci-idx">14</div><div><div class="ci-name">Galaxy A11</div><div class="ci-spec">13MP · 2GB RAM · 4000mAh · 6.4" HD+</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 200,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A10" class="catalog-item" data-cond="used" target="_blank"><div class="ci-idx">15</div><div><div class="ci-name">Galaxy A10 <span class="ci-tag budget">⚡ Budget</span></div><div class="ci-spec">13MP · 2GB RAM · 3400mAh · 6.2" HD+</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 160,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A70" class="catalog-item" data-cond="used" target="_blank"><div class="ci-idx">16</div><div><div class="ci-name">Galaxy A70</div><div class="ci-spec">32MP · 6GB RAM · 4500mAh · 6.7" Super AMOLED</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 380,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A50" class="catalog-item" data-cond="used" target="_blank"><div class="ci-idx">17</div><div><div class="ci-name">Galaxy A50</div><div class="ci-spec">25MP · 4GB RAM · 4000mAh · 6.4" Super AMOLED</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 300,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20A30" class="catalog-item" data-cond="used" target="_blank"><div class="ci-idx">18</div><div><div class="ci-name">Galaxy A30</div><div class="ci-spec">16MP · 3GB RAM · 4000mAh · 6.4" Super AMOLED</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 240,000</span></div></a>
+    </div>
+  </div>
+
+  <!-- Z Series -->
+  <div class="catalog-panel" id="z-series">
+    <div class="catalog-sub-tabs">
+      <button class="sub-tab active" onclick="filterCatalog('z-series','all',this)">All</button>
+      <button class="sub-tab" onclick="filterCatalog('z-series','fold',this)">Z Fold</button>
+      <button class="sub-tab" onclick="filterCatalog('z-series','flip',this)">Z Flip</button>
+    </div>
+    <div class="catalog-products" id="z-series-products">
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Z%20Fold6" class="catalog-item" data-cond="both" data-tier="fold" target="_blank"><div class="ci-idx">01</div><div><div class="ci-name">Galaxy Z Fold 6 <span class="ci-tag premium">💎 Premium</span></div><div class="ci-spec">50MP · 12GB RAM · 7.6" Foldable · Snapdragon 8 Gen 3</div></div><div class="ci-right"><span class="ci-price-new">UGX 7,500,000</span><span class="ci-price-used">UK Used: 5,200,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Z%20Fold5" class="catalog-item" data-cond="both" data-tier="fold" target="_blank"><div class="ci-idx">02</div><div><div class="ci-name">Galaxy Z Fold 5</div><div class="ci-spec">50MP · 12GB RAM · 7.6" Foldable · Snapdragon 8 Gen 2</div></div><div class="ci-right"><span class="ci-price-new">UGX 6,200,000</span><span class="ci-price-used">UK Used: 4,100,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Z%20Fold4" class="catalog-item" data-cond="used" data-tier="fold" target="_blank"><div class="ci-idx">03</div><div><div class="ci-name">Galaxy Z Fold 4 <span class="ci-tag deal">💎 Best Deal</span></div><div class="ci-spec">50MP · 12GB RAM · 7.6" Foldable · Snapdragon 8+ Gen 1</div></div><div class="ci-right"><span class="ci-price-new">UGX 5,000,000</span><span class="ci-price-used">UK Used: 3,200,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Z%20Flip6" class="catalog-item" data-cond="both" data-tier="flip" target="_blank"><div class="ci-idx">04</div><div><div class="ci-name">Galaxy Z Flip 6 <span class="ci-tag hot">🔥 Popular</span></div><div class="ci-spec">50MP · 12GB RAM · 6.7" Flip · Snapdragon 8 Gen 3</div></div><div class="ci-right"><span class="ci-price-new">UGX 4,800,000</span><span class="ci-price-used">UK Used: 3,300,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Z%20Flip5" class="catalog-item" data-cond="both" data-tier="flip" target="_blank"><div class="ci-idx">05</div><div><div class="ci-name">Galaxy Z Flip 5</div><div class="ci-spec">12MP · 8GB RAM · 6.7" Flip · Flex Window · 3700mAh</div></div><div class="ci-right"><span class="ci-price-new">UGX 3,800,000</span><span class="ci-price-used">UK Used: 2,500,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Z%20Flip4" class="catalog-item" data-cond="used" data-tier="flip" target="_blank"><div class="ci-idx">06</div><div><div class="ci-name">Galaxy Z Flip 4</div><div class="ci-spec">12MP · 8GB RAM · 6.7" Flip · Snapdragon 8+ Gen 1</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 1,900,000</span></div></a>
+    </div>
+  </div>
+
+  <!-- Note Series -->
+  <div class="catalog-panel" id="note-series">
+    <div class="catalog-products" id="note-series-products">
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Note20%20Ultra" class="catalog-item" data-cond="used" target="_blank"><div class="ci-idx">01</div><div><div class="ci-name">Galaxy Note 20 Ultra <span class="ci-tag deal">💎 Best Deal</span></div><div class="ci-spec">108MP · 12GB RAM · S Pen · 6.9" AMOLED · Exynos 990</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 1,400,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Note20" class="catalog-item" data-cond="used" target="_blank"><div class="ci-idx">02</div><div><div class="ci-name">Galaxy Note 20</div><div class="ci-spec">64MP · 8GB RAM · S Pen · 6.7" AMOLED · Exynos 990</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 1,050,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Note10+" class="catalog-item" data-cond="used" target="_blank"><div class="ci-idx">03</div><div><div class="ci-name">Galaxy Note 10+ <span class="ci-tag budget">⚡ Budget Option</span></div><div class="ci-spec">12MP Quad · 12GB RAM · S Pen · 6.8" AMOLED</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 780,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Note10" class="catalog-item" data-cond="used" target="_blank"><div class="ci-idx">04</div><div><div class="ci-name">Galaxy Note 10</div><div class="ci-spec">12MP · 8GB RAM · S Pen · 6.3" AMOLED</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 650,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Note9" class="catalog-item" data-cond="used" target="_blank"><div class="ci-idx">05</div><div><div class="ci-name">Galaxy Note 9</div><div class="ci-spec">12MP Dual · 6GB RAM · S Pen Bluetooth · 4000mAh</div></div><div class="ci-right"><span class="ci-price-new">—</span><span class="ci-price-used">UK Used: 480,000</span></div></a>
+    </div>
+  </div>
+
+  <!-- Tablets -->
+  <div class="catalog-panel" id="tablets-cat">
+    <div class="catalog-products" id="tablets-cat-products">
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Tab%20S10%20Ultra" class="catalog-item" data-cond="new" target="_blank"><div class="ci-idx">01</div><div><div class="ci-name">Galaxy Tab S10 Ultra <span class="ci-tag premium">💎 Premium</span></div><div class="ci-spec">13MP · 12GB RAM · 14.6" AMOLED · S Pen · 5G · 2024</div></div><div class="ci-right"><span class="ci-price-new">UGX 4,200,000</span><span class="ci-price-used">UK Used: 3,000,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Tab%20S10+" class="catalog-item" data-cond="new" target="_blank"><div class="ci-idx">02</div><div><div class="ci-name">Galaxy Tab S10+ <span class="ci-tag deal">💎 Best Deal</span></div><div class="ci-spec">13MP · 12GB RAM · 12.4" AMOLED · S Pen Included</div></div><div class="ci-right"><span class="ci-price-new">UGX 3,100,000</span><span class="ci-price-used">UK Used: 2,000,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Tab%20S10" class="catalog-item" data-cond="new" target="_blank"><div class="ci-idx">03</div><div><div class="ci-name">Galaxy Tab S10</div><div class="ci-spec">13MP · 8GB RAM · 11" Dynamic AMOLED · S Pen</div></div><div class="ci-right"><span class="ci-price-new">UGX 2,400,000</span><span class="ci-price-used">UK Used: 1,600,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Tab%20A9+" class="catalog-item" data-cond="new" target="_blank"><div class="ci-idx">04</div><div><div class="ci-name">Galaxy Tab A9+</div><div class="ci-spec">8MP · 8GB RAM · 11" LCD · 5G · Snapdragon 695</div></div><div class="ci-right"><span class="ci-price-new">UGX 1,250,000</span><span class="ci-price-used">UK Used: 820,000</span></div></a>
+      <a href="https://wa.me/256756922058?text=I%20want%20to%20order%20Samsung%20Galaxy%20Tab%20A9" class="catalog-item" data-cond="new" target="_blank"><div class="ci-idx">05</div><div><div class="ci-name">Galaxy Tab A9 <span class="ci-tag budget">⚡ Budget Pick</span></div><div class="ci-spec">8MP · 4GB RAM · 8.7" LCD · Helio G99</div></div><div class="ci-right"><span class="ci-price-new">UGX 950,000</span><span class="ci-price-used">UK Used: 620,000</span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- SELL YOUR DEVICE -->
+<section class="sell-section" id="sell">
+  <div class="sell-layout">
+    <div class="sell-left">
+      <h2>Sell Your<br>Device.</h2>
+      <p>We buy used phones, laptops, and tablets at the best prices in Kampala. Fill in your details and we'll give you an instant valuation on WhatsApp.</p>
+      <div class="sell-form" id="sellForm">
+        <div class="form-group">
+          <label class="form-label">Device Type</label>
+          <select class="form-select" id="sellDeviceType">
+            <option value="">Select device type...</option>
+            <option>Phone</option>
+            <option>Laptop</option>
+            <option>Tablet</option>
+            <option>TV</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Brand & Model</label>
+          <input type="text" class="form-input" id="sellModel" placeholder="e.g. Samsung Galaxy S22 Ultra">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Condition</label>
+          <select class="form-select" id="sellCondition">
+            <option value="">Select condition...</option>
+            <option>Brand New (sealed)</option>
+            <option>Excellent (like new)</option>
+            <option>Good (minor scratches)</option>
+            <option>Fair (visible wear)</option>
+            <option>Faulty / For parts</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Your Asking Price (UGX)</label>
+          <input type="text" class="form-input" id="sellPrice" placeholder="e.g. 1,500,000">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Description</label>
+          <textarea class="form-textarea" id="sellDesc" placeholder="Describe your device — storage, accessories included, faults if any..."></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Your WhatsApp Number</label>
+          <input type="text" class="form-input" id="sellContact" placeholder="07XXXXXXXX">
+        </div>
+        <button class="btn-dark" onclick="submitSell()" style="margin-top:8px;border:none;cursor:pointer;">
+          Send via WhatsApp →
+        </button>
+      </div>
+    </div>
+    <div class="sell-right">
+      <div class="listings-title">Current Listings</div>
+      <div style="display:flex;flex-direction:column;gap:16px;" id="dynamicListings">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SWAPS & TOP-UPS -->
+<section class="swap-section" id="swaps">
+  <div class="swap-title">Swaps &<br>Top-Ups</div>
+  <div class="swap-sub">Trade In Your Device · Upgrade Instantly</div>
+  <div class="swap-layout">
+    <div class="swap-side">
+      <h4>Your Current Device</h4>
+      <div class="sell-form">
+        <div class="form-group">
+          <label class="form-label" style="color:#666">Device</label>
+          <input type="text" class="form-input" id="swapMyDevice" placeholder="e.g. Samsung Galaxy S21" style="background:#111;border-color:#222;color:white;" oninput="calcTopUp()">
+        </div>
+        <div class="form-group">
+          <label class="form-label" style="color:#666">Condition</label>
+          <select class="form-select" id="swapMyCondition" style="background:#111;border-color:#222;color:white;" onchange="calcTopUp()">
+            <option value="1000000">Excellent</option>
+            <option value="700000">Good</option>
+            <option value="400000">Fair</option>
+            <option value="150000">Faulty</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" style="color:#666">Estimated Value</label>
+          <div style="font-family:'Unbounded',sans-serif;font-size:1.2rem;font-weight:900;color:var(--white);padding:14px 0;" id="myDeviceVal">UGX 1,000,000</div>
+        </div>
+      </div>
+    </div>
+    <div class="swap-mid">
+      <div class="swap-arrow">⇄</div>
+    </div>
+    <div class="swap-side">
+      <h4>Desired Device</h4>
+      <div class="sell-form">
+        <div class="form-group">
+          <label class="form-label" style="color:#666">Device You Want</label>
+          <select class="form-select" id="swapDesired" style="background:#111;border-color:#222;color:white;" onchange="calcTopUp()">
+            <option value="3200000">Galaxy S25 (UGX 3,200,000)</option>
+            <option value="4800000">Galaxy S25 Ultra (UGX 4,800,000)</option>
+            <option value="1650000">Galaxy A56 5G (UGX 1,650,000)</option>
+            <option value="1200000">Galaxy A36 (UGX 1,200,000)</option>
+            <option value="750000">Galaxy A16 (UGX 750,000)</option>
+            <option value="7500000">Galaxy Z Fold 6 (UGX 7,500,000)</option>
+            <option value="4800000">Galaxy Z Flip 6 (UGX 4,800,000)</option>
+            <option value="4200000">Galaxy Book4 Pro (UGX 4,200,000)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" style="color:#666">Device Price</label>
+          <div style="font-family:'Unbounded',sans-serif;font-size:1.2rem;font-weight:900;color:var(--white);padding:14px 0;" id="desiredVal">UGX 3,200,000</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="swap-topup">
+    <div class="swap-topup-label">Estimated Top-Up Amount</div>
+    <div class="swap-topup-amount" id="topUpAmount">UGX 2,200,000</div>
+  </div>
+  <div style="margin-top:32px;">
+    <a id="swapWaBtn" href="#" class="btn-blue" style="text-decoration:none;display:inline-flex;align-items:center;gap:10px;" target="_blank" onclick="buildSwapWa()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Request Swap on WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- SELL-OFF DEALS -->
+<section class="selloff-section" id="selloff">
+  <div class="selloff-title">Sell-Off<br>Deals.</div>
+  <div class="selloff-sub">Urgent Deals · Clearance Prices · Limited Stock</div>
+  <div class="selloff-grid" id="selloffGrid">
+    <!-- Populated by JS -->
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why reveal">
+  <div class="why-title">Why Buy<br>Here.</div>
+  <div class="why-list">
+    <div class="why-row">
+      <div class="why-num">01</div>
+      <div class="why-body">
+        <h3>100% Genuine Samsung</h3>
+        <p>Every product is original Samsung. No fakes, no copies. All devices come with official serial numbers, receipts, and can be verified on Samsung's website.</p>
+      </div>
+    </div>
+    <div class="why-row">
+      <div class="why-num">02</div>
+      <div class="why-body">
+        <h3>12-Month Warranty</h3>
+        <p>Full one-year warranty on all phones and laptops. If anything goes wrong within 12 months, we've got you covered — no questions asked.</p>
+      </div>
+    </div>
+    <div class="why-row">
+      <div class="why-num">03</div>
+      <div class="why-body">
+        <h3>Free Delivery in Kampala</h3>
+        <p>Order on WhatsApp and we'll deliver to you anywhere in Kampala for free. Fast, safe, and tracked from our shop to your door.</p>
+      </div>
+    </div>
+    <div class="why-row">
+      <div class="why-num">04</div>
+      <div class="why-body">
+        <h3>Best Price Guarantee</h3>
+        <p>Found it cheaper somewhere else in Kampala? Show us and we'll match or beat the price. We're committed to giving Uganda the best Samsung deals.</p>
+      </div>
+    </div>
+    <div class="why-row">
+      <div class="why-num">05</div>
+      <div class="why-body">
+        <h3>WhatsApp Support 24/7</h3>
+        <p>Message us any time — day or night. Get product advice, check stock, confirm prices, or place your order instantly on WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials reveal">
+  <div class="testi-title">What Customers<br>Say.</div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"Got my Galaxy S24 Ultra at the best price in Kampala. Delivered same day to Ntinda. Absolutely genuine phone with receipt. I will always come back here."</div>
+      <div class="testi-name">Brian K.</div>
+      <div class="testi-loc">Ntinda, Kampala</div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"My S22 screen was cracked badly. Brought it in and they fixed it in under 2 hours using a genuine AMOLED panel. Looks brand new. Price was fair too."</div>
+      <div class="testi-name">Patience A.</div>
+      <div class="testi-loc">Bugolobi, Kampala</div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"I swapped my old S20 Ultra for an S24 — paid a top-up and left with a brand new phone the same afternoon. The swap deal is the best thing here."</div>
+      <div class="testi-name">Moses T.</div>
+      <div class="testi-loc">Kololo, Kampala</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about reveal">
+  <div class="about-bg-text">SAMSUNG</div>
+  <h2>Samsung Store Uganda — Kampala's Samsung Specialists</h2>
+  <p>Based on William Street in the heart of Kampala, we are Uganda's dedicated Samsung store. We stock the full range of Samsung phones, laptops, tablets, TVs, and accessories — all 100% genuine. And when something goes wrong, we fix it fast with genuine parts.</p>
+  <div class="about-slogan">We Sell<span>·</span>We Buy<span>·</span>We Fix</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-left">
+    <h2>Find<br>Us.</h2>
+    <div class="cinfo">
+      <div class="cinfo-label">Location</div>
+      <div class="cinfo-value">Kisa Kyaparamara Building<br>William Street, Kampala<br>Uganda</div>
+    </div>
+    <div class="cinfo">
+      <div class="cinfo-label">Phone & WhatsApp</div>
+      <div class="cinfo-value"><a href="tel:+256756922058">0756 922 058</a></div>
+    </div>
+    <div class="cinfo">
+      <div class="cinfo-label">Email</div>
+      <div class="cinfo-value"><a href="mailto:info@samsungstoreug.com">info@samsungstoreug.com</a></div>
+    </div>
+    <div class="cinfo">
+      <div class="cinfo-label">Hours</div>
+      <div class="cinfo-value">Every Day · Always Open</div>
+    </div>
+  </div>
+  <div class="contact-right">
+    <div class="wa-block">
+      <h3>Order on WhatsApp</h3>
+      <p>The fastest way to buy. Tell us what you want, we confirm stock, you pay, we deliver. Done in minutes.</p>
+      <a href="https://wa.me/256756922058?text=Hello,%20I%20want%20to%20buy%20a%20Samsung%20product" class="wa-cta" target="_blank">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Start a Chat
+      </a>
+    </div>
+    <div class="maps-block">
+      <p>Find Us On Map</p>
+      <h3>Kisa Kyaparamara</h3>
+      <address>William Street, Kampala<br>Ground Level · Central Division</address>
+      <a href="https://maps.google.com/?q=William+Street+Kampala+Uganda" target="_blank" class="maps-link">Open Google Maps →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">SAMSUNG STORE <span>·</span> UGANDA — William Street, Kampala</div>
+  <div class="footer-slogan">WE SELL <strong>·</strong> WE BUY <strong>·</strong> WE FIX</div>
+  <div class="footer-copy">© 2025 · Sales · Repairs · Software · Accessories</div>
+</footer>
+
+<!-- FLOAT WA -->
+<a href="https://wa.me/256756922058?text=Hello,%20I%20want%20to%20buy%20a%20Samsung%20product" class="float-wa" target="_blank">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+// ── CURSOR ──
+const cursor = document.getElementById('cursor');
+document.addEventListener('mousemove', e => {
+  cursor.style.left = e.clientX + 'px';
+  cursor.style.top = e.clientY + 'px';
+});
+document.querySelectorAll('a, button').forEach(el => {
+  el.addEventListener('mouseenter', () => { cursor.style.width = '28px'; cursor.style.height = '28px'; cursor.style.mixBlendMode = 'normal'; cursor.style.background = 'rgba(20,40,160,0.3)'; });
+  el.addEventListener('mouseleave', () => { cursor.style.width = '12px'; cursor.style.height = '12px'; cursor.style.mixBlendMode = 'multiply'; cursor.style.background = 'var(--blue)'; });
+});
+
+// ── NAV SCROLL ──
+window.addEventListener('scroll', () => {
+  document.getElementById('mainNav').classList.toggle('scrolled', window.scrollY > 10);
+});
+
+// ── MOBILE MENU ──
+function openMenu() { document.getElementById('mobileMenu').classList.add('open'); }
+function closeMenu() { document.getElementById('mobileMenu').classList.remove('open'); }
+
+// ── SCROLL REVEAL ──
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1 });
+revealEls.forEach(el => observer.observe(el));
+
+// ── PRODUCT FILTER (phones) ──
+document.querySelectorAll('#phonesGrid').forEach(grid => {
+  grid.closest('.products').querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      this.closest('.products').querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const filter = this.dataset.filter;
+      grid.querySelectorAll('.prod-item').forEach(item => {
+        item.classList.toggle('hidden', filter !== 'all' && item.dataset.cat !== filter);
+      });
+    });
+  });
+});
+
+// ── PRODUCT FILTER (laptops) ──
+document.querySelectorAll('#laptopGrid').forEach(grid => {
+  grid.closest('.products-dark').querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      this.closest('.products-dark').querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const filter = this.dataset.filter;
+      grid.querySelectorAll('.prod-item').forEach(item => {
+        item.classList.toggle('hidden', filter !== 'all' && item.dataset.cat !== filter);
+      });
+    });
+  });
+});
+
+// ── REPAIR BOOKING ──
+const bookingData = { device: '', brand: '', model: '', issue: '' };
+
+function selectOption(key, value, stepId) {
+  bookingData[key] = value;
+  document.querySelectorAll(`#${stepId} .booking-option`).forEach(o => o.classList.remove('selected'));
+  event.currentTarget.classList.add('selected');
+}
+
+function nextStep(current) {
+  if (current === 3) bookingData.model = document.getElementById('modelInput').value || 'Unknown model';
+  if (current === 4 && !bookingData.issue) { alert('Please select an issue.'); return; }
+  if (current === 5) updateCost();
+  if (current === 6) buildSummary();
+
+  document.getElementById(`step${current}`).classList.remove('active');
+  document.getElementById(`step${current + 1}`).classList.add('active');
+  document.getElementById(`bp${current}`).classList.remove('active');
+  document.getElementById(`bp${current}`).classList.add('done');
+  document.getElementById(`bp${current + 1}`).classList.add('active');
+
+  if (current === 4) updateCauses();
+}
+
+function prevStep(current) {
+  document.getElementById(`step${current}`).classList.remove('active');
+  document.getElementById(`step${current - 1}`).classList.add('active');
+  document.getElementById(`bp${current}`).classList.remove('active', 'done');
+  document.getElementById(`bp${current - 1}`).classList.remove('done');
+  document.getElementById(`bp${current - 1}`).classList.add('active');
+}
+
+const causeMap = {
+  'Screen Broken': 'Likely caused by physical impact or drop. The LCD or AMOLED digitizer may be damaged. In some cases the touchscreen still works but the display is cracked.',
+  'Not Charging': 'Common causes: debris in USB-C port, faulty charging cable, damaged charging IC, or software issue preventing charging recognition.',
+  'Battery Issues': 'Battery naturally degrades over time (300-500 cycles). Extreme heat, overnight charging, or a swollen battery may be the cause.',
+  'No Display': 'Can be caused by a loose display connector, damaged flex cable, failed backlight, or software crash/bootloop.',
+  'Water Damage': 'Liquid causes short circuits on the motherboard. Acting fast greatly improves recovery chances. Do NOT charge a water-damaged phone.',
+  'Software Error': 'Could be a corrupted system update, failed app, or malware. In most cases a software re-flash resolves this without data loss.',
+  'Camera Fault': 'Possible causes: cracked camera glass, loose camera ribbon cable, or failed image sensor. Front and rear cameras are separate modules.',
+  'Other': 'Our technicians will perform a full diagnostic check. Please describe the issue in detail when you message us.'
+};
+
+const costMap = {
+  'Screen Broken': 'UGX 120,000 – 280,000',
+  'Not Charging': 'UGX 50,000 – 120,000',
+  'Battery Issues': 'UGX 70,000 – 150,000',
+  'No Display': 'UGX 80,000 – 200,000',
+  'Water Damage': 'UGX 100,000 – 350,000',
+  'Software Error': 'UGX 40,000 – 80,000',
+  'Camera Fault': 'UGX 90,000 – 200,000',
+  'Other': 'UGX 40,000 – 350,000'
+};
+
+function updateCauses() {
+  document.getElementById('causesText').textContent = causeMap[bookingData.issue] || 'Our technicians will assess the device and explain the cause in detail.';
+}
+
+function updateCost() {
+  document.getElementById('costRange').textContent = costMap[bookingData.issue] || 'UGX 50,000 – 300,000';
+}
+
+function buildSummary() {
+  const s = `Device: ${bookingData.device || 'Not specified'}\nBrand: ${bookingData.brand || 'Not specified'}\nModel: ${bookingData.model || 'Not specified'}\nIssue: ${bookingData.issue || 'Not specified'}\nEstimated Cost: ${costMap[bookingData.issue] || 'TBD'}`;
+  document.getElementById('summaryText').style.whiteSpace = 'pre-line';
+  document.getElementById('summaryText').textContent = s;
+  const msg = encodeURIComponent(`Hello Samsung Store Uganda,\n\nI need a repair:\nDevice: ${bookingData.device}\nBrand: ${bookingData.brand}\nModel: ${bookingData.model}\nIssue: ${bookingData.issue}\n\nPlease confirm cost and availability. Thank you.`);
+  document.getElementById('bookWaBtn').href = `https://wa.me/256756922058?text=${msg}`;
+}
+
+// ── CATALOG TABS ──
+function showCatalog(panelId, btn) {
+  document.querySelectorAll('.catalog-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.catalog-tab').forEach(b => b.classList.remove('active'));
+  document.getElementById(panelId).classList.add('active');
+  btn.classList.add('active');
+}
+
+function filterCatalog(panelId, filter, btn) {
+  btn.closest('.catalog-sub-tabs').querySelectorAll('.sub-tab').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const products = document.querySelectorAll(`#${panelId}-products .catalog-item`);
+  products.forEach(item => {
+    if (filter === 'all') { item.classList.remove('hidden'); return; }
+    const cond = item.dataset.cond || '';
+    const tier = item.dataset.tier || '';
+    const match = cond === filter || cond === 'both' || tier === filter;
+    item.classList.toggle('hidden', !match);
+  });
+}
+
+// ── SELL FORM ──
+function submitSell() {
+  const type = document.getElementById('sellDeviceType').value;
+  const model = document.getElementById('sellModel').value;
+  const cond = document.getElementById('sellCondition').value;
+  const price = document.getElementById('sellPrice').value;
+  const desc = document.getElementById('sellDesc').value;
+  const contact = document.getElementById('sellContact').value;
+  const msg = encodeURIComponent(`Hello Samsung Store Uganda,\n\nI want to SELL my device:\nType: ${type}\nModel: ${model}\nCondition: ${cond}\nAsking Price: UGX ${price}\nDescription: ${desc}\nMy contact: ${contact}\n\nPlease make me an offer. Thank you.`);
+  window.open(`https://wa.me/256756922058?text=${msg}`, '_blank');
+}
+
+// ── DYNAMIC LISTINGS ──
+const listings = [
+  { device: 'Samsung Galaxy S23 Ultra', cond: 'UK Used – Excellent', desc: '512GB, Phantom Black, no scratches, S Pen intact. Original charger included.', price: 'UGX 2,100,000', contact: '0701234567', urgent: true, time: '2 hours ago' },
+  { device: 'iPhone 14 Pro Max', cond: 'UK Used – Good', desc: '256GB, Deep Purple, minor scratches on back. Battery health 89%.', price: 'UGX 3,400,000', contact: '0789876543', urgent: false, time: '5 hours ago' },
+  { device: 'Samsung Galaxy A54', cond: 'Brand New – Sealed', desc: '128GB, Awesome Violet. Unopened box with all accessories.', price: 'UGX 1,050,000', contact: '0756112233', urgent: true, time: 'Yesterday' },
+];
+
+function renderListings() {
+  const container = document.getElementById('dynamicListings');
+  container.innerHTML = listings.map(l => `
+    <div class="listing-card">
+      ${l.urgent ? '<div class="listing-badge">🔴 Urgent</div>' : ''}
+      <div class="listing-device">${l.device}</div>
+      <div class="listing-cond">${l.cond}</div>
+      <div class="listing-desc">${l.desc}</div>
+      <div class="listing-price">${l.price}</div>
+      <div class="listing-time">Posted: ${l.time}</div>
+      <div class="listing-actions">
+        <a href="https://wa.me/256${l.contact.replace(/^0/,'')}?text=Hi, I saw your listing on Samsung Store Uganda. Is the ${encodeURIComponent(l.device)} still available?" class="btn-wa-sm" target="_blank">💬 WhatsApp</a>
+        <a href="tel:+256${l.contact.replace(/^0/,'')}" class="btn-call-sm">📞 Call</a>
+      </div>
+    </div>
+  `).join('');
+}
+renderListings();
+
+// ── SELL-OFF DEALS ──
+const selloffDeals = [
+  { name: 'Galaxy S22 Ultra', cond: 'UK Used', price: 'UGX 1,480,000', urgent: true },
+  { name: 'Galaxy A52s', cond: 'UK Used', price: 'UGX 520,000', urgent: false },
+  { name: 'Galaxy Tab S7', cond: 'UK Used', price: 'UGX 1,100,000', urgent: true },
+  { name: 'Galaxy Note 20', cond: 'UK Used', price: 'UGX 950,000', urgent: false },
+  { name: 'Galaxy Z Flip 4', cond: 'UK Used', price: 'UGX 1,780,000', urgent: true },
+  { name: 'Galaxy Book4', cond: 'UK Used', price: 'UGX 2,100,000', urgent: false },
+  { name: 'Galaxy S10+', cond: 'UK Used', price: 'UGX 380,000', urgent: true },
+  { name: 'Galaxy A33', cond: 'UK Used', price: 'UGX 450,000', urgent: false },
+];
+
+function renderSelloff() {
+  document.getElementById('selloffGrid').innerHTML = selloffDeals.map(d => `
+    <div class="selloff-card">
+      ${d.urgent ? '<span class="urgent-badge">🔴 Urgent Deal</span>' : ''}
+      <div class="selloff-name">${d.name}</div>
+      <div class="selloff-cond">${d.cond}</div>
+      <div class="selloff-price">${d.price}</div>
+      <div class="selloff-actions">
+        <a href="https://wa.me/256756922058?text=I%20want%20to%20buy%20the%20sell-off%20deal%3A%20${encodeURIComponent(d.name)}%20at%20${encodeURIComponent(d.price)}" class="btn-wa-sm" target="_blank">💬 Buy Now</a>
+      </div>
+    </div>
+  `).join('');
+}
+renderSelloff();
+
+// ── SWAP CALCULATOR ──
+function calcTopUp() {
+  const myVal = parseInt(document.getElementById('swapMyCondition').value) || 1000000;
+  const desiredVal = parseInt(document.getElementById('swapDesired').value) || 3200000;
+  document.getElementById('myDeviceVal').textContent = 'UGX ' + myVal.toLocaleString();
+  document.getElementById('desiredVal').textContent = 'UGX ' + desiredVal.toLocaleString();
+  const topUp = Math.max(0, desiredVal - myVal);
+  document.getElementById('topUpAmount').textContent = 'UGX ' + topUp.toLocaleString();
+}
+
+function buildSwapWa() {
+  const myDevice = document.getElementById('swapMyDevice').value || 'my current device';
+  const myVal = document.getElementById('myDeviceVal').textContent;
+  const desired = document.getElementById('swapDesired').options[document.getElementById('swapDesired').selectedIndex].text;
+  const topUp = document.getElementById('topUpAmount').textContent;
+  const msg = encodeURIComponent(`Hello Samsung Store Uganda,\n\nI want to do a SWAP:\nMy Device: ${myDevice}\nEstimated Value: ${myVal}\nI Want: ${desired}\nEstimated Top-Up: ${topUp}\n\nPlease confirm and advise. Thank you.`);
+  document.getElementById('swapWaBtn').href = `https://wa.me/256756922058?text=${msg}`;
+}
+calcTopUp();
+</script>
+</body>
+</html>
